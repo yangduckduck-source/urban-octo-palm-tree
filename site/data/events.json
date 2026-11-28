@@ -1,53 +1,17 @@
 {
  "meta": {
-  "updated_at": "2026-11-28T08:53+09:00",
+  "updated_at": "2026-11-29T08:53+09:00",
   "runs": [
    {
-    "mission": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
-    "found": 4,
-    "kept": 4
-   },
-   {
-    "mission": "청주 도서관·문화기관",
-    "found": 1,
-    "kept": 1
+    "mission": "지방 도서관 게시판 직접 열람",
+    "found": 3,
+    "kept": 3
    }
   ],
-  "count": 126,
-  "added": 5
+  "count": 128,
+  "added": 3
  },
  "events": [
-  {
-   "title": "명강의 Big10 — 이정모",
-   "date": "2026-10-14",
-   "start": "19:30",
-   "end": "21:00",
-   "city": "서울",
-   "venue": "광화문 교보빌딩 23층 대산홀",
-   "speakers": [
-    "이정모"
-   ],
-   "book": "",
-   "categories": [
-    "인문"
-   ],
-   "format": "강연",
-   "audience": "성인",
-   "festival": "",
-   "price": "유료",
-   "price_note": "",
-   "registration": "교보문고 문화공간에서 예매",
-   "url": "https://store.kyobobook.co.kr/culture/lecture-top-ten",
-   "summary": "과학 커뮤니케이터 이정모의 교보문고 명강의 시리즈 강연.",
-   "confidence": "확정",
-   "relevance": 0.35,
-   "speaker_weight": 0.6,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "d0d162394c",
-   "score": 49
-  },
   {
    "source": "서울 서점 북토크",
    "title": "정보라 북토크 『한밤의 시간표』",
@@ -3100,6 +3064,36 @@
    "score": 75
   },
   {
+   "source": "지방 도서관 게시판 직접 열람",
+   "title": "청주기적의도서관 제26회 도서관 학교 — 그림책이 들려주는 삶의 자리 (2/4회)",
+   "date": "2026-12-02",
+   "start": "10:00",
+   "end": "",
+   "city": "청주",
+   "venue": "청주기적의도서관",
+   "speakers": [],
+   "book": "",
+   "categories": [
+    "문학",
+    "인문"
+   ],
+   "format": "강좌",
+   "audience": "성인",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "청주기적의도서관 누리집에서 선착순 신청(성인 25명)",
+   "url": "https://www.newsis.com/view/NISX20261103_0003852809",
+   "summary": "작가·그림책 전문 큐레이터와 문학·예술 관점에서 그림책을 읽는 성인 대상 인문학 강좌.",
+   "confidence": "보도",
+   "relevance": 0.45,
+   "speaker_weight": 0.35,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "id": "caa9b22467",
+   "score": 58
+  },
+  {
    "speakers": [],
    "book": "",
    "categories": [
@@ -3380,6 +3374,36 @@
    "last_seen": "2026-11-24",
    "id": "f80a505631",
    "score": 50
+  },
+  {
+   "source": "지방 도서관 게시판 직접 열람",
+   "title": "청주기적의도서관 제26회 도서관 학교 — 그림책이 들려주는 삶의 자리 (3/4회)",
+   "date": "2026-12-09",
+   "start": "10:00",
+   "end": "",
+   "city": "청주",
+   "venue": "청주기적의도서관",
+   "speakers": [],
+   "book": "",
+   "categories": [
+    "문학",
+    "인문"
+   ],
+   "format": "강좌",
+   "audience": "성인",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "청주기적의도서관 누리집에서 선착순 신청(성인 25명)",
+   "url": "https://www.newsis.com/view/NISX20261103_0003852809",
+   "summary": "작가·그림책 전문 큐레이터와 문학·예술 관점에서 그림책을 읽는 성인 대상 인문학 강좌.",
+   "confidence": "보도",
+   "relevance": 0.45,
+   "speaker_weight": 0.35,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "id": "809e1abf3c",
+   "score": 58
   },
   {
    "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
@@ -3729,6 +3753,36 @@
    "last_seen": "2026-11-24",
    "id": "e87677cc9f",
    "score": 44
+  },
+  {
+   "source": "지방 도서관 게시판 직접 열람",
+   "title": "청주기적의도서관 제26회 도서관 학교 — 그림책이 들려주는 삶의 자리 (4/4회)",
+   "date": "2026-12-16",
+   "start": "10:00",
+   "end": "",
+   "city": "청주",
+   "venue": "청주기적의도서관",
+   "speakers": [],
+   "book": "",
+   "categories": [
+    "문학",
+    "인문"
+   ],
+   "format": "강좌",
+   "audience": "성인",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "청주기적의도서관 누리집에서 선착순 신청(성인 25명)",
+   "url": "https://www.newsis.com/view/NISX20261103_0003852809",
+   "summary": "작가·그림책 전문 큐레이터와 문학·예술 관점에서 그림책을 읽는 성인 대상 인문학 강좌.",
+   "confidence": "보도",
+   "relevance": 0.45,
+   "speaker_weight": 0.35,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "id": "82578f330f",
+   "score": 58
   },
   {
    "source": "서울 철학·인문 강좌",
