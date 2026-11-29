@@ -13,9 +13,9 @@
    "last_slot": 739949
   },
   "도서전·독서대전·북페스티벌": {
-   "cursor": 27,
-   "last_run": "2026-11-27",
-   "last_slot": 739947
+   "cursor": 30,
+   "last_run": "2026-11-30",
+   "last_slot": 739950
   },
   "서울 대형 구립도서관 강연": {
    "cursor": 9,
@@ -23,29 +23,29 @@
    "last_slot": 739949
   },
   "서울 도서관 강연": {
-   "cursor": 39,
-   "last_run": "2026-11-28",
-   "last_slot": 739948
+   "cursor": 42,
+   "last_run": "2026-11-30",
+   "last_slot": 739950
   },
   "서울 독립서점·출판사 북토크": {
-   "cursor": 39,
-   "last_run": "2026-11-28",
-   "last_slot": 739948
+   "cursor": 42,
+   "last_run": "2026-11-30",
+   "last_slot": 739950
   },
   "서울 문학관·문학재단": {
-   "cursor": 27,
-   "last_run": "2026-11-27",
-   "last_slot": 739947
+   "cursor": 30,
+   "last_run": "2026-11-30",
+   "last_slot": 739950
   },
   "서울 서점 북토크": {
-   "cursor": 72,
-   "last_run": "2026-11-29",
-   "last_slot": 739949
+   "cursor": 75,
+   "last_run": "2026-11-30",
+   "last_slot": 739950
   },
   "서울 철학·인문 강좌": {
-   "cursor": 39,
-   "last_run": "2026-11-28",
-   "last_slot": 739948
+   "cursor": 42,
+   "last_run": "2026-11-30",
+   "last_slot": 739950
   },
   "세종 도서관·문화 강연": {
    "cursor": 6,
@@ -53,29 +53,29 @@
    "last_slot": 739948
   },
   "예스24·알라딘·교보 작가와의 만남": {
-   "cursor": 18,
-   "last_run": "2026-11-29",
-   "last_slot": 739949
+   "cursor": 21,
+   "last_run": "2026-11-30",
+   "last_slot": 739950
   },
   "온라인 북토크·강연": {
-   "cursor": 39,
-   "last_run": "2026-11-28",
-   "last_slot": 739948
+   "cursor": 42,
+   "last_run": "2026-11-30",
+   "last_slot": 739950
   },
   "지방 도서관 게시판 직접 열람": {
-   "cursor": 12,
-   "last_run": "2026-11-29",
-   "last_slot": 739949
+   "cursor": 16,
+   "last_run": "2026-11-30",
+   "last_slot": 739950
   },
   "청주 도서관·문화기관": {
-   "cursor": 27,
-   "last_run": "2026-11-28",
-   "last_slot": 739948
+   "cursor": 30,
+   "last_run": "2026-11-30",
+   "last_slot": 739950
   },
   "청주·충북 문학": {
-   "cursor": 27,
-   "last_run": "2026-11-27",
-   "last_slot": 739947
+   "cursor": 30,
+   "last_run": "2026-11-30",
+   "last_slot": 739950
   }
  },
  "news_seen": [
@@ -197,7 +197,27 @@
   "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4089905",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611211446392090007",
   "https://www.korea.kr/news/reporterView.do?newsId=148975237&amp;call_from=naver_news",
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7195336"
+  "https://weekly.hankooki.com/news/articleView.html?idxno=7195336",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3766696",
+  "https://www.inews365.com/news/article.html?no=945664",
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=247932",
+  "https://www.namdonews.com/news/articleView.html?idxno=930348",
+  "https://www.newsis.com/view/NISX20261127_0003886734",
+  "https://www.goodmorningcc.com/news/articleView.html?idxno=456725",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3764405",
+  "https://www.ccreview.co.kr/news/articleView.html?idxno=363664",
+  "https://www.kado.net/news/articleView.html?idxno=2088006",
+  "https://www.seoul.co.kr/news/life/exhibition/2026/11/30/20261130018001?wlog_tag3=naver",
+  "https://www.ccdn.co.kr/news/articleView.html?idxno=1114195",
+  "https://www.ggilbo.com/news/articleView.html?idxno=1196163",
+  "https://www.ccdn.co.kr/news/articleView.html?idxno=1110990",
+  "https://www.ccdn.co.kr/news/articleView.html?idxno=1111008",
+  "https://daily.hankooki.com/news/articleView.html?idxno=1424900",
+  "http://www.gocj.net/news/articleView.html?idxno=154407",
+  "https://www.kukinews.com/article/view/kuk202611290049",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261129002055421",
+  "https://www.newstnt.com/news/articleView.html?idxno=731166",
+  "https://www.ccdn.co.kr/news/articleView.html?idxno=1114121"
  ],
  "verified": {
   "04d52a55bc": "2026-11-26",
@@ -213,6 +233,7 @@
   "443f522d1d": "2026-11-16",
   "483bfb8120": "2026-11-17",
   "5a10bc3a8e": "2026-11-16",
+  "6c9f3ac264": "2026-11-30",
   "8ac6f1937b": "2026-11-03",
   "8b24ee87c1": "2026-11-03",
   "90982d4b4b": "2026-11-25",
@@ -225,6 +246,7 @@
   "b58fb45053": "2026-11-26",
   "b5fd0aa4fc": "2026-11-16",
   "b8be0c3ed2": "2026-11-21",
+  "caa9b22467": "2026-11-30",
   "cf8fd30e80": "2026-11-27",
   "d796ea0644": "2026-11-18",
   "d8aef4b925": "2026-11-20",
