@@ -1,431 +1,17 @@
 {
  "meta": {
-  "updated_at": "2026-11-30T08:52+09:00",
+  "updated_at": "2026-12-04T21:01+09:00",
   "runs": [
    {
-    "mission": "최근 한 달 지역·온라인 뉴스",
-    "found": 1,
-    "kept": 1
+    "mission": "서울 철학·인문 강좌",
+    "found": 2,
+    "kept": 2
    }
   ],
-  "count": 128,
-  "added": 1
+  "count": 117,
+  "added": 2
  },
  "events": [
-  {
-   "source": "도서전·독서대전·북페스티벌",
-   "title": "2026 서울와우북페스티벌 개막 (10/16~18)",
-   "date": "2026-10-16",
-   "start": "10:00",
-   "end": "21:30",
-   "city": "서울",
-   "venue": "홍대앞 레드로드 R1·R2, 마포출판문화진흥센터 플랫폼P, 소극장 산울림 일대 (마포구)",
-   "speakers": [
-    "김상욱",
-    "정희진",
-    "이승연",
-    "엄기호",
-    "김기영",
-    "손희정",
-    "정혜윤",
-    "이명현"
-   ],
-   "book": "",
-   "categories": [
-    "문학",
-    "인문"
-   ],
-   "format": "축제",
-   "audience": "누구나",
-   "festival": "서울와우북페스티벌",
-   "price": "유료",
-   "price_note": "프로그램별 8,000~80,000원",
-   "registration": "event-us.kr 와우컬처랩 페이지에서 10/8~10/18 사전 신청",
-   "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pSeq=11800",
-   "summary": "제22회 서울와우북페스티벌. 주제는 '변하는, 변하지 않는'이고, (사)와우컬처랩이 연다. 사흘 동안 홍대 앞에서 작가 대담과 강연이 이어지며, 주제 프로그램은 플랫폼P에서 열린다. 문화체육관광부 축제 정보로 일정이 확인됐다.",
-   "confidence": "확정",
-   "relevance": 0.7,
-   "speaker_weight": 0.6,
-   "first_seen": "2026-10-14",
-   "last_seen": "2026-10-16",
-   "id": "5e1f58913e",
-   "score": 69
-  },
-  {
-   "title": "2인2색 지역작가 책담회 — 장문석",
-   "date": "2026-10-16",
-   "start": "15:00",
-   "end": "",
-   "city": "청주",
-   "venue": "청주시립도서관",
-   "speakers": [
-    "장문석"
-   ],
-   "book": "곰이 문을 열고 들어왔다",
-   "categories": [
-    "문학"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "festival": "",
-   "price": "무료",
-   "price_note": "",
-   "registration": "청주시 도서관 누리집 공지사항에서 신청, 당일 현장 참여 가능",
-   "url": "https://www.gdtimes.kr/1223292",
-   "summary": "청주 지역 작가가 자신의 책과 창작 이야기를 들려주는 책담회 첫 회.",
-   "confidence": "보도",
-   "relevance": 0.82,
-   "speaker_weight": 0.4,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "372cf0c207",
-   "score": 68
-  },
-  {
-   "title": "작가힙톡 — 지웅배(우주먼지)",
-   "date": "2026-10-16",
-   "start": "19:30",
-   "end": "",
-   "city": "서울",
-   "venue": "서울도서관 생각마루",
-   "speakers": [
-    "지웅배"
-   ],
-   "book": "",
-   "categories": [
-    "인문"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "festival": "",
-   "price": "무료",
-   "price_note": "",
-   "registration": "서울도서관 누리집",
-   "url": "https://lib.seoul.go.kr/",
-   "summary": "서울형 작가와의 만남 '10월 작가힙톡: 사이언스, 상상과 현실 사이' 회차.",
-   "confidence": "확정",
-   "relevance": 0.3,
-   "speaker_weight": 0.5,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "887d39489c",
-   "score": 49
-  },
-  {
-   "title": "보라토크 — 이정우 ‘사람이란 무엇인가’",
-   "date": "2026-10-17",
-   "start": "14:00",
-   "end": "15:30",
-   "city": "서울",
-   "venue": "광화문 교보빌딩 23층 대산홀",
-   "speakers": [
-    "이정우"
-   ],
-   "book": "",
-   "categories": [
-    "철학",
-    "인문"
-   ],
-   "format": "강연",
-   "audience": "성인",
-   "festival": "",
-   "price": "무료",
-   "price_note": "",
-   "registration": "교보문고 문화공간 페이지에서 신청",
-   "url": "https://store.kyobobook.co.kr/culture/bora-show/859",
-   "summary": "AI 시대에 다시 떠오른 존재론적 질문을 의학·역사·철학·신학·뇌과학을 넘나들며 묻는 강연.",
-   "confidence": "확정",
-   "relevance": 0.7,
-   "speaker_weight": 0.45,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "2946d6dfa6",
-   "score": 68
-  },
-  {
-   "source": "서울 서점 북토크",
-   "title": "김혜정 북토크 『오백 년째 열다섯 0』",
-   "date": "2026-10-17",
-   "start": "14:00",
-   "end": "",
-   "city": "서울",
-   "venue": "알라딘빌딩 1층 강연장",
-   "speakers": [
-    "김혜정"
-   ],
-   "book": "오백 년째 열다섯 0",
-   "categories": [
-    "문학"
-   ],
-   "format": "북토크",
-   "audience": "청소년",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "알라딘 작가와의 만남 페이지에서 사전 신청",
-   "url": "https://aladin.co.kr/events/wevent_author.aspx",
-   "summary": "청소년 판타지 『오백 년째 열다섯』 시리즈의 김혜정 작가가 신작 『오백 년째 열다섯 0』을 들고 독자와 만나는 북토크.",
-   "confidence": "추정",
-   "relevance": 0.4,
-   "speaker_weight": 0.5,
-   "first_seen": "2026-10-17",
-   "last_seen": "2026-10-17",
-   "id": "bb5906b71b",
-   "score": 20
-  },
-  {
-   "title": "노원 야외도서관 ‘낭만보장’ — 김상근 북콘서트 ‘AI 시대, 사람을 읽다’",
-   "date": "2026-10-17",
-   "start": "15:00",
-   "end": "",
-   "city": "서울",
-   "venue": "경춘선숲길 하계2동 주민센터 앞 잔디광장 서점작가부스 (노원구)",
-   "speakers": [
-    "김상근"
-   ],
-   "book": "오디세이",
-   "categories": [
-    "인문"
-   ],
-   "format": "강연",
-   "audience": "성인",
-   "festival": "2026 노원 야외도서관 낭만보장",
-   "price": "무료",
-   "price_note": "",
-   "registration": "",
-   "url": "https://go.seoul.co.kr/news/newsView.php?id=20261007500125",
-   "summary": "'AI 시대 결국, 사람'을 주제로 한 노원 야외도서관 축제(10/17~18)의 북콘서트. 김상근 교수가 『오디세이』를 중심으로 AI 시대에 사람을 읽는 법을 이야기한다.",
-   "confidence": "보도",
-   "relevance": 0.6,
-   "speaker_weight": 0.65,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-17",
-   "id": "ab5955f04a",
-   "score": 56
-  },
-  {
-   "source": "서울 독립서점·출판사 북토크",
-   "title": "움직이는 서울형책방 ‘올오어낫싱’ — 장르소설 프로그램",
-   "date": "2026-10-17",
-   "start": "16:00",
-   "end": "17:00",
-   "city": "서울",
-   "venue": "서울도서관 광화문라운지",
-   "speakers": [],
-   "book": "",
-   "categories": [
-    "문학"
-   ],
-   "format": "북토크",
-   "audience": "청소년",
-   "festival": "서울야외도서관",
-   "price": "무료",
-   "price_note": "",
-   "registration": "서울도서관 누리집 신청 (10/1~10/14, 마감), 20명",
-   "url": "https://lib.seoul.go.kr/lecture/applyList",
-   "summary": "2026 움직이는 서울형책방 14회차. 서점 올오어낫싱이 장르소설을 함께 읽고 범인을 추리해 보는 프로그램을 연다.",
-   "confidence": "확정",
-   "relevance": 0.6,
-   "speaker_weight": 0.4,
-   "first_seen": "2026-10-10",
-   "last_seen": "2026-10-17",
-   "id": "2d467ab01d",
-   "score": 38
-  },
-  {
-   "title": "연희시음회 Vol.2 — 서윤빈 × 오산하 ‘포스트 아포칼립스’",
-   "date": "2026-10-17",
-   "start": "",
-   "end": "",
-   "city": "서울",
-   "venue": "연희문학창작촌 (서대문구)",
-   "speakers": [
-    "서윤빈",
-    "오산하"
-   ],
-   "book": "",
-   "categories": [
-    "문학",
-    "글쓰기"
-   ],
-   "format": "대담",
-   "audience": "성인",
-   "festival": "문학으로 모이는 방법들 2026",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "서울문화재단 누리집·연희문학창작촌 인스타그램(@artspace_yeonhui)에서 안내",
-   "url": "https://www.newscj.com/news/articleView.html?idxno=3438999",
-   "summary": "연희문학창작촌 입주작가인 소설가와 시인이 '포스트 아포칼립스'를 주제로 서로의 창작을 이야기한다.",
-   "confidence": "보도",
-   "relevance": 0.88,
-   "speaker_weight": 0.5,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "0dd45428d0",
-   "score": 80
-  },
-  {
-   "title": "현대로 보는 문학 — 상주작가와 독자 대담 (1회)",
-   "date": "2026-10-17",
-   "start": "",
-   "end": "",
-   "city": "서울",
-   "venue": "김수영문학관 (도봉구)",
-   "speakers": [],
-   "book": "",
-   "categories": [
-    "문학"
-   ],
-   "format": "대담",
-   "audience": "성인",
-   "festival": "",
-   "price": "무료",
-   "price_note": "",
-   "registration": "김수영문학관 누리집 확인 (10.17~11.14, 총 5회)",
-   "url": "https://munjang.or.kr/facilities/detail.es?mid=a70705000000&id=1244",
-   "summary": "최신 한국문학을 함께 읽고 문학관 상주작가와 자유롭게 대담하는 5회 프로그램의 첫 회.",
-   "confidence": "추정",
-   "relevance": 0.82,
-   "speaker_weight": 0.4,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "16b215bda0",
-   "score": 56
-  },
-  {
-   "source": "예스24·알라딘 작가와의 만남",
-   "title": "[클래스24] 천선란 『이끼숲』 북토크 with 한소범 기자",
-   "date": "2026-10-18",
-   "start": "13:00",
-   "city": "서울",
-   "venue": "서울영화센터 7층 (을지로3가)",
-   "speakers": [
-    "천선란",
-    "한소범"
-   ],
-   "book": "이끼숲",
-   "categories": [
-    "문학",
-    "글쓰기"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "price": "미확인",
-   "registration": "예스24 클래스24 선착순 모집",
-   "url": "https://www.yes24.com/Product/Search?query=%EB%B6%81%ED%86%A0%ED%81%AC",
-   "summary": "SF 소설가 천선란이 『이끼숲』의 세계와 쓰는 과정을 기자 한소범과 이야기한다.",
-   "confidence": "보도",
-   "relevance": 0.88,
-   "speaker_weight": 0.85,
-   "end": "",
-   "festival": "",
-   "price_note": "",
-   "first_seen": "2026-10-17",
-   "last_seen": "2026-10-17",
-   "id": "bcf4ce5fda",
-   "score": 79
-  },
-  {
-   "source": "예스24·알라딘 작가와의 만남",
-   "title": "[클래스24] 김초엽 『태양 아래 올리브』 북토크 with 서윤빈",
-   "date": "2026-10-18",
-   "start": "15:00",
-   "city": "서울",
-   "venue": "서울영화센터 7층 (을지로3가)",
-   "speakers": [
-    "김초엽",
-    "서윤빈"
-   ],
-   "book": "태양 아래 올리브",
-   "categories": [
-    "문학",
-    "글쓰기"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "price": "유료",
-   "price_note": "5,000원",
-   "registration": "예스24 클래스24에서 신청",
-   "url": "https://www.yes24.com/Product/Search?query=%EB%B6%81%ED%86%A0%ED%81%AC",
-   "summary": "김초엽 작가가 신작을 두고 소설가 서윤빈과 대담한다. 작가 둘이 나누는 창작 이야기.",
-   "confidence": "보도",
-   "relevance": 0.9,
-   "speaker_weight": 0.9,
-   "end": "",
-   "festival": "",
-   "first_seen": "2026-10-17",
-   "last_seen": "2026-10-17",
-   "id": "8f3aa1cc64",
-   "score": 82
-  },
-  {
-   "source": "서울 독립서점·출판사 북토크",
-   "title": "움직이는 서울형책방 ‘책의 기분’ — 시 수선 콜라주 워크숍",
-   "date": "2026-10-18",
-   "start": "15:00",
-   "end": "16:00",
-   "city": "서울",
-   "venue": "서울도서관 광화문라운지",
-   "speakers": [],
-   "book": "",
-   "categories": [
-    "글쓰기",
-    "문학"
-   ],
-   "format": "워크숍",
-   "audience": "누구나",
-   "festival": "서울야외도서관",
-   "price": "무료",
-   "price_note": "",
-   "registration": "서울도서관 누리집 신청 (10/15 마감), 30명",
-   "url": "https://lib.seoul.go.kr/lecture/applyList",
-   "summary": "기존 시의 구절을 오리고 이어 붙여 새 시를 짓는 콜라주 방식의 시 쓰기 워크숍.",
-   "confidence": "확정",
-   "relevance": 0.7,
-   "speaker_weight": 0.4,
-   "first_seen": "2026-10-10",
-   "last_seen": "2026-10-17",
-   "id": "ac122fdb0a",
-   "score": 77
-  },
-  {
-   "title": "마스터피스 토크 — 현기영 다시 읽기",
-   "date": "2026-10-18",
-   "start": "",
-   "end": "",
-   "city": "서울",
-   "venue": "연희문학창작촌 (서대문구)",
-   "speakers": [
-    "홍기돈",
-    "정지아"
-   ],
-   "book": "",
-   "categories": [
-    "문학"
-   ],
-   "format": "대담",
-   "audience": "성인",
-   "festival": "문학으로 모이는 방법들 2026",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "서울문화재단 누리집·연희문학창작촌 인스타그램(@artspace_yeonhui)에서 안내",
-   "url": "https://www.newscj.com/news/articleView.html?idxno=3438999",
-   "summary": "평론가 홍기돈과 소설가 정지아가 현기영의 주요 작품을 다시 읽으며 그 안의 시대의 기억과 역사를 짚는다.",
-   "confidence": "보도",
-   "relevance": 0.92,
-   "speaker_weight": 0.85,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-17",
-   "id": "f9e58d47bb",
-   "score": 82
-  },
   {
    "source": "서울 문학관·문학재단",
    "title": "구병모 북토크 『파쇄』",
@@ -3250,6 +2836,37 @@
    "score": 40
   },
   {
+   "source": "서울 철학·인문 강좌",
+   "title": "서울대 철학사상연구소 AI 강좌 — 김현섭 ‘The Ethics and Politics of Friendship with AI’",
+   "date": "2026-12-07",
+   "start": "16:00",
+   "end": "18:00",
+   "city": "서울",
+   "venue": "서울대 철학사상연구소 6동 403호",
+   "speakers": [
+    "김현섭"
+   ],
+   "book": "",
+   "categories": [
+    "철학"
+   ],
+   "format": "강좌",
+   "audience": "누구나",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "",
+   "url": "https://www.snu.ac.kr/snunow/events",
+   "summary": "AI 시대의 윤리·정체성을 묻는 철학 강좌 회차(11/2~12/14 시리즈).",
+   "confidence": "보도",
+   "relevance": 0.6,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "id": "a3d179ece8",
+   "score": 61
+  },
+  {
    "source": "예스24·알라딘 작가와의 만남",
    "title": "오디오매거진 <월간 강유원> 오프라인 강연",
    "date": "2026-12-07",
@@ -3628,6 +3245,37 @@
    "last_seen": "2026-11-30",
    "id": "f26d56e324",
    "score": 38
+  },
+  {
+   "source": "서울 철학·인문 강좌",
+   "title": "서울대 철학사상연구소 AI 강좌 — 김지현 ‘Integrity Matters: AI와 함께 무엇이 되어갈 것인가’",
+   "date": "2026-12-14",
+   "start": "16:00",
+   "end": "18:00",
+   "city": "서울",
+   "venue": "서울대 철학사상연구소 6동 403호",
+   "speakers": [
+    "김지현"
+   ],
+   "book": "",
+   "categories": [
+    "철학"
+   ],
+   "format": "강좌",
+   "audience": "누구나",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "",
+   "url": "https://www.snu.ac.kr/snunow/events",
+   "summary": "AI 시대의 윤리·정체성을 묻는 철학 강좌 회차(11/2~12/14 시리즈).",
+   "confidence": "보도",
+   "relevance": 0.6,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "id": "1feeed322e",
+   "score": 61
   },
   {
    "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
