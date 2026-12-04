@@ -1,49 +1,11 @@
 {
  "meta": {
-  "updated_at": "2026-12-04T21:01+09:00",
-  "runs": [
-   {
-    "mission": "서울 철학·인문 강좌",
-    "found": 2,
-    "kept": 2
-   }
-  ],
-  "count": 117,
-  "added": 2
+  "updated_at": "2026-12-05T08:51+09:00",
+  "runs": [],
+  "count": 116,
+  "added": 0
  },
  "events": [
-  {
-   "source": "서울 문학관·문학재단",
-   "title": "구병모 북토크 『파쇄』",
-   "date": "2026-10-20",
-   "city": "서울",
-   "venue": "서울책보고 (송파구 잠실나루역)",
-   "speakers": [
-    "구병모"
-   ],
-   "book": "파쇄",
-   "categories": [
-    "문학",
-    "글쓰기"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "festival": "서울책보고 가을 기획전 〈세계 엮기 – 문학의 시리즈〉",
-   "price": "미확인",
-   "registration": "서울책보고 누리집 일정 및 행사 게시판 확인",
-   "url": "https://view.asiae.co.kr/article/2026090815170306871",
-   "summary": "구병모 작가가 『파쇄』를 두고 독자와 이야기를 나눈다. 문학 시리즈 기획전 연계 북토크.",
-   "confidence": "보도",
-   "relevance": 0.9,
-   "speaker_weight": 0.85,
-   "start": "",
-   "end": "",
-   "price_note": "",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-18",
-   "id": "3d1887f384",
-   "score": 80
-  },
   {
    "source": "서울 철학·인문 강좌",
    "start": "10:30",

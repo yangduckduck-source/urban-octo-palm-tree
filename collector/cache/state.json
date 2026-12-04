@@ -4,6 +4,7 @@
  ],
  "library_urls": {
   "국립세종도서관": "https://www.mcst.go.kr/slibrary/",
+  "국립청주박물관": "https://cheongju.museum.go.kr",
   "청주시립도서관 (청주시도서관평생학습본부)": "https://library.cheongju.go.kr/lib/front/"
  },
  "missions": {
@@ -38,9 +39,9 @@
    "last_slot": 739954
   },
   "서울 서점 북토크": {
-   "cursor": 78,
-   "last_run": "2026-12-04",
-   "last_slot": 739954
+   "cursor": 81,
+   "last_run": "2026-12-05",
+   "last_slot": 739955
   },
   "서울 철학·인문 강좌": {
    "cursor": 45,
@@ -53,9 +54,9 @@
    "last_slot": 739954
   },
   "예스24·알라딘·교보 작가와의 만남": {
-   "cursor": 24,
-   "last_run": "2026-12-04",
-   "last_slot": 739954
+   "cursor": 27,
+   "last_run": "2026-12-05",
+   "last_slot": 739955
   },
   "온라인 북토크·강연": {
    "cursor": 45,
@@ -63,9 +64,9 @@
    "last_slot": 739954
   },
   "지방 도서관 게시판 직접 열람": {
-   "cursor": 20,
-   "last_run": "2026-12-04",
-   "last_slot": 739954
+   "cursor": 24,
+   "last_run": "2026-12-05",
+   "last_slot": 739955
   },
   "청주 도서관·문화기관": {
    "cursor": 33,
@@ -248,7 +249,31 @@
   "https://www.jjan.kr/article/20261202500307",
   "http://www.opinionnews.co.kr/news/articleView.html?idxno=147811",
   "https://www.ekn.kr/web/view.php?key=20261202027157423",
-  "https://sateconomy.co.kr/news/view/1065600545265462"
+  "https://sateconomy.co.kr/news/view/1065600545265462",
+  "https://www.donga.com/news/Culture/article/all/20261204/135146101/2",
+  "https://www.imaeil.com/page/view/2026120215051437894",
+  "http://www.inews365.com/news/article.html?no=946463",
+  "https://www.dynews.co.kr/news/articleView.html?idxno=876833",
+  "https://www.ezyeconomy.com/news/articleView.html?idxno=242484",
+  "https://www.dynews.co.kr/news/articleView.html?idxno=876606",
+  "https://www.jbnews.com/news/articleView.html?idxno=1517414",
+  "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=924351",
+  "https://thetracker.co.kr/View.aspx?No=4344113",
+  "https://www.seoultimes.news/news/article.html?no=2000103099",
+  "https://www.insnews.co.kr/news/articleView.html?idxno=94233",
+  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500755",
+  "https://www.ziksir.com/news/articleView.html?idxno=155769",
+  "https://www.joongangenews.com/news/articleView.html?idxno=568815",
+  "http://www.ftoday.co.kr/news/articleView.html?idxno=371256",
+  "https://www.joongdo.co.kr/web/view.php?key=20261203010000477",
+  "http://www.ikld.kr/news/articleView.html?idxno=345225",
+  "https://www.bntnews.co.kr/article/view/bnt202612050023",
+  "http://www.ikoreanspirit.com/news/articleView.html?idxno=88580",
+  "https://www.jjan.kr/article/20261201500269",
+  "https://www.ftimes.kr/news/articleView.html?idxno=41529",
+  "https://www.asiaa.co.kr/news/articleView.html?idxno=274534",
+  "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603269",
+  "https://www.mediajeju.com/news/articleView.html?idxno=367709"
  ],
  "verified": {
   "04d52a55bc": "2026-11-26",
@@ -273,6 +298,7 @@
   "90982d4b4b": "2026-11-25",
   "90a7b5b8b3": "2026-11-28",
   "9f71b3b23e": "2026-11-16",
+  "a3d179ece8": "2026-12-05",
   "a41e46bcda": "2026-11-21",
   "a5d1877c27": "2026-11-17",
   "a628c611be": "2026-11-16",
@@ -286,7 +312,9 @@
   "d8aef4b925": "2026-11-20",
   "e508abc626": "2026-11-21",
   "f1481b4cbb": "2026-11-23",
+  "f4f15e0891": "2026-12-05",
   "f5e4d08aec": "2026-11-16",
-  "f68f867c30": "2026-11-16"
+  "f68f867c30": "2026-11-16",
+  "f80a505631": "2026-12-05"
  }
 }
