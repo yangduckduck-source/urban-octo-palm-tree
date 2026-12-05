@@ -1,105 +1,17 @@
 {
  "meta": {
-  "updated_at": "2026-12-05T08:51+09:00",
-  "runs": [],
-  "count": 116,
+  "updated_at": "2026-12-06T08:51+09:00",
+  "runs": [
+   {
+    "mission": "재확인",
+    "found": 1,
+    "kept": 1
+   }
+  ],
+  "count": 113,
   "added": 0
  },
  "events": [
-  {
-   "source": "서울 철학·인문 강좌",
-   "start": "10:30",
-   "end": "12:30",
-   "city": "서울",
-   "venue": "강서아트리움 (강서구 가로공원로 195)",
-   "speakers": [],
-   "book": "",
-   "categories": [
-    "인문"
-   ],
-   "format": "강좌",
-   "audience": "성인",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "강서문화원 문의",
-   "url": "https://www.heraldk.com/article/2026021214020220252",
-   "confidence": "추정",
-   "relevance": 0.4,
-   "speaker_weight": 0.3,
-   "title": "2026 강서 문화 아카데미 — 10월 강좌",
-   "date": "2026-10-21",
-   "summary": "강서문화원이 3~12월 매월 셋째 주 수요일에 여는 인문학 강좌의 10월 회차. 날짜는 운영 규칙으로 추정한 것이고, 주제와 강사는 아직 알려지지 않았다.",
-   "first_seen": "2026-10-18",
-   "last_seen": "2026-10-18",
-   "id": "905c0f75d7",
-   "score": 36
-  },
-  {
-   "title": "퇴근길 스몰토크 ‘가을에 시작(詩作)하세요’ — 강원석 ‘어떻게 사세요’",
-   "date": "2026-10-21",
-   "start": "19:00",
-   "end": "",
-   "city": "청주",
-   "venue": "한국공예관 공연장",
-   "speakers": [
-    "강원석"
-   ],
-   "book": "",
-   "categories": [
-    "문학"
-   ],
-   "format": "강연",
-   "audience": "성인",
-   "festival": "",
-   "price": "무료",
-   "price_note": "",
-   "registration": "",
-   "url": "http://www.cctimes.kr/news/articleView.html?idxno=929890",
-   "summary": "시인의 강연과 가수 추가열의 공연을 엮은 청주 인문학 콘서트 두 번째 무대.",
-   "confidence": "보도",
-   "relevance": 0.7,
-   "speaker_weight": 0.45,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-17",
-   "id": "1cea19e873",
-   "score": 64
-  },
-  {
-   "source": "서울 문학관·문학재단",
-   "title": "문학동네시인선 15주년 북토크 — 임유영 · 이기리 · 신이인",
-   "date": "2026-10-21",
-   "city": "서울",
-   "venue": "서울책보고 (송파구 잠실나루역)",
-   "speakers": [
-    "임유영",
-    "이기리",
-    "신이인"
-   ],
-   "categories": [
-    "문학",
-    "글쓰기"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "festival": "서울책보고 가을 기획전 〈세계 엮기 – 문학의 시리즈〉",
-   "price": "미확인",
-   "registration": "서울책보고 누리집 일정 및 행사 게시판 확인",
-   "url": "https://www.kyosu.net/news/articleView.html?idxno=209922",
-   "summary": "문학동네시인선 출간 15주년을 기념해 젊은 시인 세 명이 시 쓰기와 시집을 이야기한다.",
-   "confidence": "보도",
-   "relevance": 0.9,
-   "speaker_weight": 0.6,
-   "start": "",
-   "end": "",
-   "book": "",
-   "price_note": "",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-18",
-   "id": "e5b2445fc6",
-   "score": 80
-  },
   {
    "source": "예스24·알라딘 작가와의 만남",
    "title": "송길영 북토크 『시대예보: 수고인류의 시간』",
@@ -2954,35 +2866,35 @@
    "score": 58
   },
   {
-   "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+   "source": "재확인",
    "title": "보라토크 - 조승우 편",
    "date": "2026-12-09",
-   "start": "19:40",
-   "end": "",
+   "start": "20:00",
+   "end": "21:30",
    "city": "서울",
-   "venue": "교보문고 문화공간(서울)",
+   "venue": "광화문 교보빌딩 23층 대산홀",
    "speakers": [
     "조승우"
    ],
-   "book": "",
+   "book": "채소과일식",
    "categories": [
     "인문"
    ],
-   "format": "북토크",
+   "format": "강연",
    "audience": "성인",
    "festival": "",
-   "price": "미확인",
+   "price": "무료",
    "price_note": "",
    "registration": "교보문고 문화공간 페이지에서 신청",
-   "url": "https://store.kyobobook.co.kr/culture/bora-show",
-   "summary": "",
-   "confidence": "보도",
+   "url": "https://store.kyobobook.co.kr/culture/bora-show/880",
+   "summary": "한약사·한약학자 조승우가 채소과일식을 이야기하는 강연.",
+   "confidence": "확정",
    "relevance": 0.3,
    "speaker_weight": 0.45,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-12-06",
    "id": "a18f76758d",
-   "score": 45
+   "score": 46
   },
   {
    "source": "청주 도서관·문화기관",
