@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-06T08:51+09:00",
+  "updated_at": "2026-12-07T08:51+09:00",
   "runs": [
    {
     "mission": "재확인",
@@ -8,137 +8,10 @@
     "kept": 1
    }
   ],
-  "count": 113,
+  "count": 109,
   "added": 0
  },
  "events": [
-  {
-   "source": "예스24·알라딘 작가와의 만남",
-   "title": "송길영 북토크 『시대예보: 수고인류의 시간』",
-   "date": "2026-10-22",
-   "start": "19:00",
-   "end": "",
-   "city": "서울",
-   "venue": "알라딘빌딩 1층 강연장",
-   "speakers": [
-    "송길영"
-   ],
-   "book": "시대예보: 수고인류의 시간",
-   "categories": [
-    "인문"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "알라딘 작가와의 만남 페이지에서 신청 (9/29~10/18)",
-   "url": "https://aladin.co.kr/events/wevent_author.aspx",
-   "summary": "송길영 작가가 신간 『시대예보: 수고인류의 시간』을 소개하는 알라딘 북토크.",
-   "confidence": "확정",
-   "relevance": 0.5,
-   "speaker_weight": 0.75,
-   "first_seen": "2026-10-10",
-   "last_seen": "2026-10-18",
-   "id": "cd1be275c0",
-   "score": 56
-  },
-  {
-   "source": "예스24·알라딘 작가와의 만남",
-   "title": "김연수 × 한소범 북토크 『눈 내리는 삼일포』 출간 기념",
-   "date": "2026-10-22",
-   "start": "19:30",
-   "city": "서울",
-   "venue": "알라딘 주최 (장소는 이벤트 페이지 확인)",
-   "speakers": [
-    "김연수",
-    "한소범"
-   ],
-   "book": "눈 내리는 삼일포",
-   "categories": [
-    "문학",
-    "글쓰기"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "price": "미확인",
-   "registration": "알라딘 작가와의 만남 응모 (10.12~10.19)",
-   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
-   "summary": "아홉 편의 단편을 묶은 새 소설집을 두고 김연수 작가가 단편을 쓰는 일에 대해 이야기한다.",
-   "confidence": "확정",
-   "relevance": 0.95,
-   "speaker_weight": 0.95,
-   "end": "",
-   "festival": "",
-   "price_note": "",
-   "first_seen": "2026-10-17",
-   "last_seen": "2026-10-17",
-   "id": "97effeb406",
-   "score": 83
-  },
-  {
-   "title": "통섭의 광장 — 김상균 ‘두 번째 지능과 함께 진화하는 인류’",
-   "date": "2026-10-22",
-   "start": "19:30",
-   "end": "",
-   "city": "청주",
-   "venue": "MBC충북 공개홀",
-   "speakers": [
-    "김상균"
-   ],
-   "book": "",
-   "categories": [
-    "인문"
-   ],
-   "format": "강연",
-   "audience": "성인",
-   "festival": "",
-   "price": "무료",
-   "price_note": "",
-   "registration": "충북교육도서관 누리집 사전 신청 (300명)",
-   "url": "https://www.krcom.co.kr/news/articleView.html?idxno=237037",
-   "summary": "AI와 인간의 미래를 다루는 충북교육도서관 교양 강연. 사전 질문 중심 질의응답.",
-   "confidence": "보도",
-   "relevance": 0.5,
-   "speaker_weight": 0.6,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-17",
-   "id": "2d7e731cfb",
-   "score": 49
-  },
-  {
-   "source": "서울 문학관·문학재단",
-   "title": "힙독클럽 작가와의 만남 9회 — 변지영 작가",
-   "date": "2026-10-22",
-   "start": "20:00",
-   "end": "21:00",
-   "city": "온라인",
-   "venue": "줌",
-   "speakers": [
-    "변지영",
-    "허희"
-   ],
-   "book": "",
-   "categories": [
-    "인문"
-   ],
-   "format": "북토크",
-   "audience": "누구나",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "힙독클럽 뉴스레터 신청 링크 (10/8 10:00~10/21 17:00), 300명",
-   "url": "https://maily.so/hipdokclub/posts/w6ovpm4pok5",
-   "summary": "힙독클럽의 온라인 작가와의 만남. 변지영 작가가 '[본캐 vs 부캐] 우리는 왜 다른 모습의 나를 만들게 될까'를 주제로 이야기하고, 허희 문학평론가가 진행한다.",
-   "confidence": "확정",
-   "relevance": 0.5,
-   "speaker_weight": 0.5,
-   "first_seen": "2026-10-18",
-   "last_seen": "2026-10-18",
-   "id": "aa7a0e3a27",
-   "score": 55
-  },
   {
    "title": "2인2색 지역작가 책담회 — 김정태 수필가",
    "date": "2026-10-23",
@@ -3121,7 +2994,7 @@
    "score": 38
   },
   {
-   "source": "서울 철학·인문 강좌",
+   "source": "재확인",
    "title": "서울대 철학사상연구소 AI 강좌 — 김지현 ‘Integrity Matters: AI와 함께 무엇이 되어갈 것인가’",
    "date": "2026-12-14",
    "start": "16:00",
@@ -3133,23 +3006,24 @@
    ],
    "book": "",
    "categories": [
-    "철학"
+    "철학",
+    "인문"
    ],
-   "format": "강좌",
+   "format": "강연",
    "audience": "누구나",
    "festival": "",
-   "price": "미확인",
+   "price": "무료",
    "price_note": "",
    "registration": "",
-   "url": "https://www.snu.ac.kr/snunow/events",
-   "summary": "AI 시대의 윤리·정체성을 묻는 철학 강좌 회차(11/2~12/14 시리즈).",
-   "confidence": "보도",
-   "relevance": 0.6,
-   "speaker_weight": 0.4,
+   "url": "https://www.snu.ac.kr/snunow/events?bbsidx=177470&md=v",
+   "summary": "AI와 함께 살아갈 인간의 정체성과 윤리를 묻는 강좌.",
+   "confidence": "확정",
+   "relevance": 0.7,
+   "speaker_weight": 0.5,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "id": "1feeed322e",
-   "score": 61
+   "score": 68
   },
   {
    "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
