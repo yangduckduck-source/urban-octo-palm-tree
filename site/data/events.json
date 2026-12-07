@@ -1,112 +1,27 @@
 {
  "meta": {
-  "updated_at": "2026-12-07T08:51+09:00",
+  "updated_at": "2026-12-08T08:53+09:00",
   "runs": [
    {
-    "mission": "재확인",
+    "mission": "서울 독립서점·출판사 북토크",
     "found": 1,
     "kept": 1
+   },
+   {
+    "mission": "서울 서점 북토크",
+    "found": 2,
+    "kept": 2
+   },
+   {
+    "mission": "온라인 북토크·강연",
+    "found": 2,
+    "kept": 2
    }
   ],
-  "count": 109,
-  "added": 0
+  "count": 110,
+  "added": 4
  },
  "events": [
-  {
-   "title": "2인2색 지역작가 책담회 — 김정태 수필가",
-   "date": "2026-10-23",
-   "start": "14:00",
-   "end": "",
-   "city": "청주",
-   "venue": "청주시립도서관",
-   "speakers": [
-    "김정태"
-   ],
-   "book": "",
-   "categories": [
-    "문학",
-    "글쓰기"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "festival": "",
-   "price": "무료",
-   "price_note": "",
-   "registration": "청주시 도서관 누리집 공지사항, 현장 참여 가능",
-   "url": "https://www.gdtimes.kr/1223292",
-   "summary": "제5회 신동문문학상을 받은 수필가가 수필 쓰기와 작품 세계를 이야기한다.",
-   "confidence": "보도",
-   "relevance": 0.86,
-   "speaker_weight": 0.45,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-17",
-   "id": "a6ee9046d8",
-   "score": 75
-  },
-  {
-   "source": "서울 문학관·문학재단",
-   "title": "2026 서울문학기행 문학강연 — 은희경 『또 못 버린 물건들』과 나의 인생 아카이브",
-   "date": "2026-10-23",
-   "start": "19:00",
-   "end": "",
-   "city": "서울",
-   "venue": "청담동복합문화센터 (강남구립청담도서관)",
-   "speakers": [
-    "은희경"
-   ],
-   "book": "또 못 버린 물건들",
-   "categories": [
-    "문학",
-    "글쓰기"
-   ],
-   "format": "강연",
-   "audience": "성인",
-   "festival": "2026 서울문학기행",
-   "price": "무료",
-   "price_note": "",
-   "registration": "강남구립도서관 누리집에서 신청 (10/9~10/22)",
-   "url": "https://mediahub.seoul.go.kr/archives/2018550",
-   "summary": "서울시 ‘2026 서울문학기행’ 문학강연. 은희경 작가가 『또 못 버린 물건들』을 바탕으로, 물건과 기억을 모아 하나뿐인 자신을 만드는 ‘인생 아카이브’를 이야기한다.",
-   "confidence": "확정",
-   "relevance": 0.85,
-   "speaker_weight": 0.9,
-   "first_seen": "2026-10-18",
-   "last_seen": "2026-10-18",
-   "id": "0bb982ddaa",
-   "score": 82
-  },
-  {
-   "title": "보라토크 — 일라이자 리드",
-   "date": "2026-10-23",
-   "start": "19:30",
-   "end": "21:00",
-   "city": "서울",
-   "venue": "광화문 교보빌딩 23층 대산홀",
-   "speakers": [
-    "일라이자 리드"
-   ],
-   "book": "",
-   "categories": [
-    "인문"
-   ],
-   "format": "강연",
-   "audience": "성인",
-   "festival": "",
-   "price": "무료",
-   "price_note": "",
-   "registration": "교보문고 문화공간 페이지에서 신청",
-   "url": "https://store.kyobobook.co.kr/culture/bora-show",
-   "summary": "교보문고 무료 강연 시리즈 보라토크 회차. 주제는 공지 확인.",
-   "confidence": "확정",
-   "relevance": 0.45,
-   "speaker_weight": 0.5,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "22557f7c93",
-   "score": 50
-  },
   {
    "title": "제14회 충북교육도서관 북 페스티벌 개막",
    "date": "2026-10-24",
@@ -3231,14 +3146,14 @@
    "price_note": "",
    "registration": "알라딘 이벤트 페이지에서 신청",
    "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
-   "summary": "",
+   "summary": "서품 40주년을 맞은 김하종 신부와 함께하는 김영사 북토크.",
    "confidence": "보도",
-   "relevance": 0.3,
-   "speaker_weight": 0.4,
+   "relevance": 0.4,
+   "speaker_weight": 0.5,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-12-08",
    "id": "64253ee5e8",
-   "score": 44
+   "score": 48
   },
   {
    "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
@@ -3393,6 +3308,98 @@
    "score": 42
   },
   {
+   "source": "온라인 북토크·강연",
+   "title": "한국고전번역교육원 제38차 동계 한문특강",
+   "date": "2026-12-21",
+   "start": "",
+   "end": "",
+   "city": "온라인",
+   "venue": "온라인 강의",
+   "speakers": [],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "강좌",
+   "audience": "누구나",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "한국고전번역교육원 누리집",
+   "url": "https://www.lecturernews.com/news/articleView.html?idxno=215055",
+   "summary": "한문 원전 이해와 고전 문헌 독해를 다루는 무료 온라인 강의. 12월 21일 시작.",
+   "confidence": "보도",
+   "relevance": 0.5,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "id": "f014a69fc5",
+   "score": 46
+  },
+  {
+   "source": "온라인 북토크·강연",
+   "title": "월간 나답게 토킹 12월호 — 이주열·류태섭 ‘계산된 모험’",
+   "date": "2026-12-22",
+   "start": "19:00",
+   "end": "20:30",
+   "city": "서울",
+   "venue": "역삼역 인근 마루180",
+   "speakers": [
+    "이주열",
+    "류태섭"
+   ],
+   "book": "계산된 모험",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "무료",
+   "price_note": "선착순 100명",
+   "registration": "이벤터스, 12월 19일 마감",
+   "url": "https://www.yugacrew.com/news/readytostart-booktalk",
+   "summary": "자기계발 성격의 저자 대담.",
+   "confidence": "보도",
+   "relevance": 0.25,
+   "speaker_weight": 0.3,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "id": "55d7df941c",
+   "score": 42
+  },
+  {
+   "source": "서울 독립서점·출판사 북토크",
+   "title": "헤지스×카페꼼마 겨울밤 낭독회 — 김영하",
+   "date": "2026-12-23",
+   "start": "19:30",
+   "end": "21:00",
+   "city": "서울",
+   "venue": "명동 헤지스 스페이스 H",
+   "speakers": [
+    "김영하"
+   ],
+   "book": "",
+   "categories": [
+    "문학"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "헤지스 공식 인스타그램·문학동네 페이스북으로 신청",
+   "url": "https://www.insight.co.kr/news/195813",
+   "summary": "문학동네 카페꼼마와 헤지스가 여는 겨울밤 낭독·북토크 2회차에 소설가 김영하가 출연한다.",
+   "confidence": "보도",
+   "relevance": 0.85,
+   "speaker_weight": 0.9,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "id": "aed9fef0af",
+   "score": 77
+  },
+  {
    "source": "도서전·독서대전·북페스티벌",
    "title": "서울책보고 겨울 프로그램 북토크 — 박소령 ‘실패를 통과하는 일’",
    "date": "2026-12-23",
@@ -3422,6 +3429,38 @@
    "last_seen": "2026-11-18",
    "id": "858f75231a",
    "score": 51
+  },
+  {
+   "source": "서울 서점 북토크",
+   "title": "서울책보고 북토크 — 문유석 ‘나로 살 결심’",
+   "date": "2027-01-15",
+   "start": "",
+   "end": "",
+   "city": "서울",
+   "venue": "서울책보고",
+   "speakers": [
+    "문유석"
+   ],
+   "book": "나로 살 결심",
+   "categories": [
+    "문학",
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "서울책보고 인스타그램 프로필 링크",
+   "url": "https://mediahub.seoul.go.kr/archives/2016583",
+   "summary": "서울책보고 겨울 프로그램으로 문유석 작가가 독자와 만나 이야기를 나눈다.",
+   "confidence": "보도",
+   "relevance": 0.65,
+   "speaker_weight": 0.7,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "id": "d68b81be77",
+   "score": 66
   }
  ]
 }
