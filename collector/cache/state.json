@@ -1,6 +1,12 @@
 {
  "blocked_urls": [
-  "https://lib.seoul.go.kr/"
+  "https://event.yes24.com/",
+  "https://lib.seoul.go.kr/",
+  "https://m.yes24.com/yescalendar",
+  "https://store.kyobobook.co.kr/culture/bora-show",
+  "https://store.kyobobook.co.kr/culture/lecture-top-ten",
+  "https://www.aladin.co.kr/events/wevent_author.aspx",
+  "https://www.aladin.co.kr/m/mEventmain.aspx?eType=author"
  ],
  "library_urls": {
   "국립세종도서관": "https://www.mcst.go.kr/slibrary/",
@@ -39,9 +45,9 @@
    "last_slot": 739957
   },
   "서울 서점 북토크": {
-   "cursor": 90,
-   "last_run": "2026-12-08",
-   "last_slot": 739958
+   "cursor": 93,
+   "last_run": "2026-12-09",
+   "last_slot": 739959
   },
   "서울 철학·인문 강좌": {
    "cursor": 51,
@@ -54,9 +60,9 @@
    "last_slot": 739957
   },
   "예스24·알라딘·교보 작가와의 만남": {
-   "cursor": 36,
-   "last_run": "2026-12-08",
-   "last_slot": 739958
+   "cursor": 39,
+   "last_run": "2026-12-09",
+   "last_slot": 739959
   },
   "온라인 북토크·강연": {
    "cursor": 51,
@@ -64,9 +70,9 @@
    "last_slot": 739958
   },
   "지방 도서관 게시판 직접 열람": {
-   "cursor": 36,
-   "last_run": "2026-12-08",
-   "last_slot": 739958
+   "cursor": 40,
+   "last_run": "2026-12-09",
+   "last_slot": 739959
   },
   "청주 도서관·문화기관": {
    "cursor": 39,
@@ -301,7 +307,12 @@
   "https://www.ekn.kr/web/view.php?key=20261207022179663",
   "https://www.newsgn.com/news/articleView.html?idxno=590557",
   "https://www.m-i.kr/news/articleView.html?idxno=2028087",
-  "https://www.joongangenews.com/news/articleView.html?idxno=569378"
+  "https://www.joongangenews.com/news/articleView.html?idxno=569378",
+  "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925543",
+  "http://www.pckworld.com/article.php?aid=11306593708",
+  "https://www.womennews.co.kr/news/articleView.html?idxno=285390",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292352&amp;CMPT_CD=P0010&amp;utm_source=naver&amp;utm_medium=newsearch&amp;utm_campaign=naver_news",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081502346510456"
  ],
  "verified": {
   "04d52a55bc": "2026-11-26",
@@ -319,10 +330,12 @@
   "443f522d1d": "2026-11-16",
   "483bfb8120": "2026-11-17",
   "5a10bc3a8e": "2026-11-16",
+  "64253ee5e8": "2026-12-09",
   "6842bba82e": "2026-12-08",
   "6ac653ff3a": "2026-12-04",
   "6c9f3ac264": "2026-11-30",
   "809e1abf3c": "2026-12-04",
+  "82578f330f": "2026-12-09",
   "88f1d2e73d": "2026-12-06",
   "8ac6f1937b": "2026-11-03",
   "8b24ee87c1": "2026-11-03",
@@ -335,6 +348,7 @@
   "a41e46bcda": "2026-11-21",
   "a5d1877c27": "2026-11-17",
   "a628c611be": "2026-11-16",
+  "aa4f22fe61": "2026-12-09",
   "b0df9c9dbe": "2026-11-25",
   "b58fb45053": "2026-11-26",
   "b5fd0aa4fc": "2026-11-16",

@@ -1,88 +1,22 @@
 {
  "meta": {
-  "updated_at": "2026-12-08T08:53+09:00",
+  "updated_at": "2026-12-09T08:51+09:00",
   "runs": [
    {
-    "mission": "서울 독립서점·출판사 북토크",
+    "mission": "서울 서점 북토크",
     "found": 1,
     "kept": 1
    },
    {
-    "mission": "서울 서점 북토크",
-    "found": 2,
-    "kept": 2
-   },
-   {
-    "mission": "온라인 북토크·강연",
-    "found": 2,
-    "kept": 2
+    "mission": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+    "found": 1,
+    "kept": 1
    }
   ],
   "count": 110,
-  "added": 4
+  "added": 2
  },
  "events": [
-  {
-   "title": "제14회 충북교육도서관 북 페스티벌 개막",
-   "date": "2026-10-24",
-   "start": "10:00",
-   "end": "",
-   "city": "청주",
-   "venue": "충북교육도서관 일원",
-   "speakers": [],
-   "book": "",
-   "categories": [
-    "문학",
-    "인문"
-   ],
-   "format": "축제",
-   "audience": "누구나",
-   "festival": "제14회 충북교육도서관 북 페스티벌",
-   "price": "무료",
-   "price_note": "",
-   "registration": "교육도서관 누리집 사전 신청(10.1~), 일부 추첨",
-   "url": "https://www.cctimes.kr/news/articleView.html?idxno=929895",
-   "summary": "36개 행사 70회 프로그램의 이틀 축제. 야외도서관·북마켓·전시가 함께 열린다.",
-   "confidence": "보도",
-   "relevance": 0.5,
-   "speaker_weight": 0.4,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "e08773b5f7",
-   "score": 59
-  },
-  {
-   "source": "서울 서점 북토크",
-   "title": "강효미 북토크 『우리 반 오랑우탄』",
-   "date": "2026-10-24",
-   "start": "13:00",
-   "end": "",
-   "city": "서울",
-   "venue": "알라딘빌딩 1층 강연장",
-   "speakers": [
-    "강효미"
-   ],
-   "book": "우리 반 오랑우탄",
-   "categories": [
-    "문학"
-   ],
-   "format": "북토크",
-   "audience": "어린이",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "알라딘 작가와의 만남 페이지에서 신청 (10/2~10/23)",
-   "url": "https://aladin.co.kr/events/wevent_author.aspx",
-   "summary": "동화작가 강효미가 『우리 반 오랑우탄』을 들고 어린이 독자와 만나는 북토크.",
-   "confidence": "확정",
-   "relevance": 0.25,
-   "speaker_weight": 0.5,
-   "first_seen": "2026-10-17",
-   "last_seen": "2026-10-18",
-   "id": "64cbac25fa",
-   "score": 18
-  },
   {
    "title": "북토크 — 은희경 『시간의 감촉』",
    "date": "2026-10-25",
@@ -3066,6 +3000,35 @@
    "score": 44
   },
   {
+   "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+   "title": "예스24 페이지&스테이지 Vol.4 — 듄 북토크",
+   "date": "2026-12-15",
+   "start": "20:00",
+   "end": "",
+   "city": "서울",
+   "venue": "CGV영등포 타임스퀘어",
+   "speakers": [],
+   "book": "듄",
+   "categories": [
+    "문학"
+   ],
+   "format": "북토크",
+   "audience": "누구나",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "",
+   "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285390",
+   "summary": "SF 소설 '듄'을 주제로 한 복합 문화 행사.",
+   "confidence": "보도",
+   "relevance": 0.35,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "id": "aa2ac6ffc1",
+   "score": 55
+  },
+  {
    "source": "지방 도서관 게시판 직접 열람",
    "title": "청주기적의도서관 제26회 도서관 학교 — 그림책이 들려주는 삶의 자리 (4/4회)",
    "date": "2026-12-16",
@@ -3429,6 +3392,39 @@
    "last_seen": "2026-11-18",
    "id": "858f75231a",
    "score": 51
+  },
+  {
+   "source": "서울 서점 북토크",
+   "title": "싱어송라이터 장재인 북콘서트 — 율콘(YULCON) 두 번째 무대",
+   "date": "2026-12-24",
+   "start": "20:00",
+   "end": "",
+   "city": "서울",
+   "venue": "성수동 성수율",
+   "speakers": [
+    "장재인",
+    "이제야"
+   ],
+   "book": "타이틀이 필요할까",
+   "categories": [
+    "문학",
+    "글쓰기"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "",
+   "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285390",
+   "summary": "'읽고, 듣고, 쓰고, 노래하는 삶'을 주제로 첫 산문집을 쓴 계기를 이제야 시인과 나누고 라이브 무대와 사인회를 여는 자리.",
+   "confidence": "보도",
+   "relevance": 0.5,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "id": "b3c6793c16",
+   "score": 65
   },
   {
    "source": "서울 서점 북토크",
