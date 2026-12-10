@@ -45,9 +45,9 @@
    "last_slot": 739960
   },
   "서울 서점 북토크": {
-   "cursor": 96,
-   "last_run": "2026-12-10",
-   "last_slot": 739960
+   "cursor": 99,
+   "last_run": "2026-12-11",
+   "last_slot": 739961
   },
   "서울 철학·인문 강좌": {
    "cursor": 54,
@@ -60,9 +60,9 @@
    "last_slot": 739960
   },
   "예스24·알라딘·교보 작가와의 만남": {
-   "cursor": 42,
-   "last_run": "2026-12-10",
-   "last_slot": 739960
+   "cursor": 45,
+   "last_run": "2026-12-11",
+   "last_slot": 739961
   },
   "온라인 북토크·강연": {
    "cursor": 54,
@@ -70,9 +70,9 @@
    "last_slot": 739960
   },
   "지방 도서관 게시판 직접 열람": {
-   "cursor": 44,
-   "last_run": "2026-12-10",
-   "last_slot": 739960
+   "cursor": 48,
+   "last_run": "2026-12-11",
+   "last_slot": 739961
   },
   "청주 도서관·문화기관": {
    "cursor": 42,
@@ -322,13 +322,19 @@
   "https://www.kado.net/news/articleView.html?idxno=2090371",
   "https://chmbc.co.kr/article/14178164",
   "http://www.breaknews.com/1258423",
-  "https://www.newstnt.com/news/articleView.html?idxno=733323"
+  "https://www.newstnt.com/news/articleView.html?idxno=733323",
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=248421",
+  "https://www.ccdn.co.kr/news/articleView.html?idxno=1116859",
+  "https://www.sportsworldi.com/newsView/20261210505529",
+  "https://www.sportsworldi.com/newsView/20261210504109",
+  "http://www.kwangju.co.kr/article.php?aid=1796892600806205007"
  ],
  "verified": {
   "04d52a55bc": "2026-11-26",
   "074f553bfb": "2026-11-16",
   "0fd3104b83": "2026-11-25",
   "1feeed322e": "2026-12-07",
+  "23b1bd5cae": "2026-12-11",
   "2a1febbeed": "2026-12-04",
   "2a256a5b1a": "2026-11-28",
   "2a383f416d": "2026-11-18",

@@ -6,7 +6,7 @@ X-WR-CALNAME:북토크 캘린더
 X-WR-TIMEZONE:Asia/Seoul
 BEGIN:VEVENT
 UID:f2f08ec3e9@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261027T190000
 DTEND;TZID=Asia/Seoul:20261027T210000
 SUMMARY:김지윤 × 집착서점(이강) 북토크 『호신술 클럽』
@@ -16,7 +16,7 @@ URL:https://aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:96af42614a@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261028T132000
 DTEND;TZID=Asia/Seoul:20261028T180000
 SUMMARY:교보문고 2027 트렌드 프리뷰 — 전미영 · 김덕진 · 김광석 · 송길영
@@ -26,7 +26,7 @@ URL:https://www.fnnews.com/news/202610060920255153
 END:VEVENT
 BEGIN:VEVENT
 UID:55324e19e9@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261028T193000
 DTEND;TZID=Asia/Seoul:20261028T213000
 SUMMARY:김선우 × 이제야 북토크 『엄마가 떠나자 엄마가 많아졌다』
@@ -36,7 +36,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:06ae9ee6c4@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:성해나 북토크 『우리가 열 번을 나고 죽을 때』
@@ -46,7 +46,7 @@ URL:https://view.asiae.co.kr/article/2026090815170306871
 END:VEVENT
 BEGIN:VEVENT
 UID:54bbdfe5d4@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:영화로운 인문산책 (2026 하반기) — 10월 강좌
@@ -56,7 +56,7 @@ URL:https://www.ddm.go.kr/reserve/selectLctreList.do?key=3249
 END:VEVENT
 BEGIN:VEVENT
 UID:b58ab01e09@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261029T190000
 DTEND;TZID=Asia/Seoul:20261029T210000
 SUMMARY:소복이 북토크 『엄마가 도망갔다』
@@ -66,7 +66,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:92cd7de67b@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261030T190000
 DTEND;TZID=Asia/Seoul:20261030T203000
 SUMMARY:서울도서관 문학낭독회 — 정여울 「헤르만 헤세와 함께하는 낭독의 밤」
@@ -76,7 +76,7 @@ URL:https://lib.seoul.go.kr/
 END:VEVENT
 BEGIN:VEVENT
 UID:28e74bfd20@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261030T190000
 DTEND;TZID=Asia/Seoul:20261030T210000
 SUMMARY:황보름 작가와의 만남 『윗집 부부』 (작가 힙톡)
@@ -86,7 +86,7 @@ URL:https://www.jungbunews.com/news/articleView.html?idxno=2775723
 END:VEVENT
 BEGIN:VEVENT
 UID:c7c8623cfc@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261031T130000
 DTEND;TZID=Asia/Seoul:20261031T140000
 SUMMARY:[클래스24] 『콕 찔려도\, 탱탱한 마음』 김해선 선생님 북토크
@@ -96,7 +96,7 @@ URL:https://event.yes24.com/class?eventNo=276764
 END:VEVENT
 BEGIN:VEVENT
 UID:ef7beabab2@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261031T140000
 DTEND;TZID=Asia/Seoul:20261031T160000
 SUMMARY:윤윤구 북토크 『2028 대한민국 대학입시 트렌드』
@@ -106,7 +106,7 @@ URL:https://aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:98b853dde5@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261031T140000
 DTEND;TZID=Asia/Seoul:20261031T153000
 SUMMARY:보라키즈 — 김경일 편
@@ -116,7 +116,7 @@ URL:https://store.kyobobook.co.kr/culture/bora-show
 END:VEVENT
 BEGIN:VEVENT
 UID:8afc445d90@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261031T143000
 DTEND;TZID=Asia/Seoul:20261031T163000
 SUMMARY:책읽는청주 20주년 — 문유석 『나로 살 결심』
@@ -126,7 +126,7 @@ URL:https://www.krcom.co.kr/news/articleView.html?idxno=240112
 END:VEVENT
 BEGIN:VEVENT
 UID:f4678a8f4d@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261101T120000
 DTEND;TZID=Asia/Seoul:20261101T141000
 SUMMARY:시 읽는 서울지하철 — 2호선 객실 시 낭송 & 시청역 파이널 버스킹
@@ -136,7 +136,7 @@ URL:https://news.seoul.go.kr/gov/archives/581721
 END:VEVENT
 BEGIN:VEVENT
 UID:871d92867a@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261102T140000
 DTEND;TZID=Asia/Seoul:20261102T160000
 SUMMARY:제2회 유네스코 세계 시 낭송대회 본선
@@ -146,7 +146,7 @@ URL:https://www.theteams.kr/activities/page/338012/lc
 END:VEVENT
 BEGIN:VEVENT
 UID:f8471c5127@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261102T160000
 DTEND;TZID=Asia/Seoul:20261102T180000
 SUMMARY:서울대 철학사상연구소 강연 시리즈 (1회) — 천현득 ‘블랙박스와 더불어 사유하기’
@@ -156,7 +156,7 @@ URL:https://www.snu.ac.kr/snunow/events?bbsidx=177470&md=v
 END:VEVENT
 BEGIN:VEVENT
 UID:e1c20291d2@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261103T190000
 DTEND;TZID=Asia/Seoul:20261103T210000
 SUMMARY:2026 세계작가와의 대화 — 데이먼 갤것 × 박혜진 ‘마음과 마음을 잇는 마법: 책의 목소리’
@@ -166,7 +166,7 @@ URL:https://store.kyobobook.co.kr/culture/classic-list
 END:VEVENT
 BEGIN:VEVENT
 UID:8ac6f1937b@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:편집자의 세 번 읽기 (1회) — 김준섭 편집자
@@ -176,7 +176,7 @@ URL:https://www.newscj.com/news/articleView.html?idxno=3438999
 END:VEVENT
 BEGIN:VEVENT
 UID:8b24ee87c1@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:퇴근길 스몰토크 — 도종환 시인
@@ -186,7 +186,7 @@ URL:http://www.cctimes.kr/news/articleView.html?idxno=929890
 END:VEVENT
 BEGIN:VEVENT
 UID:598b6c9522@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261105T150000
 DTEND;TZID=Asia/Seoul:20261105T170000
 SUMMARY:한성대 기초학문 특강 ① 역사학 — 홍용진 ‘근대 유럽 역사’
@@ -196,7 +196,7 @@ URL:https://hansung.ac.kr/bbs/hansung/2127/225257/artclView.do
 END:VEVENT
 BEGIN:VEVENT
 UID:9c71792718@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261105T160000
 DTEND;TZID=Asia/Seoul:20261105T180000
 SUMMARY:학부대학 명사 특강 — 정세랑
@@ -206,7 +206,7 @@ URL:https://cls.snu.ac.kr/notice/?mod=document&uid=80366
 END:VEVENT
 BEGIN:VEVENT
 UID:7545745739@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261105T193000
 DTEND;TZID=Asia/Seoul:20261105T213000
 SUMMARY:김윤경 북토크 『가르친다는 건 곧 사랑한다는 것』
@@ -216,7 +216,7 @@ URL:https://aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:a6ca74478c@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261106T173000
 DTEND;TZID=Asia/Seoul:20261106T193000
 SUMMARY:독산도서관 ‘가을밤 작가 힙톡’ — 아동문학 작가 북토크 (11월 6일)
@@ -226,7 +226,7 @@ URL:https://www.newswire.co.kr/newsRead.php?no=1044676
 END:VEVENT
 BEGIN:VEVENT
 UID:30c080ff4c@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261106T190000
 DTEND;TZID=Asia/Seoul:20261106T203000
 SUMMARY:서울도서관 문학낭독회 — 정여울 「헤르만 헤세와 함께하는 낭독의 밤」
@@ -236,7 +236,7 @@ URL:https://www.newscj.com/news/articleView.html?idxno=3441611
 END:VEVENT
 BEGIN:VEVENT
 UID:d458628236@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261106T190000
 DTEND;TZID=Asia/Seoul:20261106T210000
 SUMMARY:김소영 작가 초청 강연 — 어린이\, 미래에서 온 사람
@@ -246,7 +246,7 @@ URL:https://www.gukjenews.com/news/articleView.html?idxno=3736022
 END:VEVENT
 BEGIN:VEVENT
 UID:f1a5e06b08@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:[클래스24] 『뜨개질하는 할머니가 되고 싶어』 김재경 저자 북토크
@@ -256,7 +256,7 @@ URL:https://www.yes24.com/Product/Class
 END:VEVENT
 BEGIN:VEVENT
 UID:df6678fa8a@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:[클래스24] 『토깽이 아줌마의 계절이 드는 집』 김정은 저자 줌 강연
@@ -266,7 +266,7 @@ URL:https://www.yes24.com/Product/Class
 END:VEVENT
 BEGIN:VEVENT
 UID:e397af0ce5@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261107T140000
 DTEND;TZID=Asia/Seoul:20261107T160000
 SUMMARY:[클래스24] 『실전 시황 트레이딩』 이진호 북토크
@@ -276,7 +276,7 @@ URL:https://www.yes24.com/Product/Class
 END:VEVENT
 BEGIN:VEVENT
 UID:b902ab30dc@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261107T150000
 DTEND;TZID=Asia/Seoul:20261107T170000
 SUMMARY:예술의전당 인문아카데미 공연 연계 과정 — 테네시 윌리엄스의 <유리동물원> : 우리들의 자화상
@@ -286,7 +286,7 @@ URL:https://www.sac.or.kr/site/main/board/academy_stats/318796
 END:VEVENT
 BEGIN:VEVENT
 UID:6873b1c7f2@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:[클래스24] 이정모 작가 북토크
@@ -296,7 +296,7 @@ URL:https://www.yes24.com/Product/Class
 END:VEVENT
 BEGIN:VEVENT
 UID:ae3400f524@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261110T140000
 DTEND;TZID=Asia/Seoul:20261110T160000
 SUMMARY:종로도서관 개관기념일 특강 「당신의 계절을 시로 쓰다」 (1강)
@@ -306,7 +306,7 @@ URL:http://enews.sen.go.kr/news/view.do?bbsSn=192371&step1=6&step2=1
 END:VEVENT
 BEGIN:VEVENT
 UID:07ee1698ef@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:[클래스24] 『나를 사랑하는 데에도 연습이 필요해』 임가은 저자 북토크
@@ -316,7 +316,7 @@ URL:https://www.yes24.com/Product/Class
 END:VEVENT
 BEGIN:VEVENT
 UID:100bb37ee2@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261111T190000
 DTEND;TZID=Asia/Seoul:20261111T210000
 SUMMARY:성동구립도서관 문화가 있는 날 김헌 작가와의 만남 — 『오뒷세이아』가 오늘 우리에게 묻다
@@ -326,7 +326,7 @@ URL:http://www.enewstoday.co.kr/news/articleView.html?idxno=2484860
 END:VEVENT
 BEGIN:VEVENT
 UID:7bf5ef648c@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:편집자의 세 번 읽기 (2회) — 김준섭 편집자
@@ -336,7 +336,7 @@ URL:https://www.newscj.com/news/articleView.html?idxno=3438999
 END:VEVENT
 BEGIN:VEVENT
 UID:7b6aace41e@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261112T150000
 DTEND;TZID=Asia/Seoul:20261112T170000
 SUMMARY:한성대 기초학문 특강 ② 철학 — 윤형식 ‘시장과 인간: 모더니티에 대한 철학적 성찰’
@@ -346,7 +346,7 @@ URL:https://hansung.ac.kr/bbs/hansung/2127/225257/artclView.do
 END:VEVENT
 BEGIN:VEVENT
 UID:864de5cf08@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:[클래스24] 『쏘쿨의 구축명품 아파트 내집마련』 쏘쿨 저자 온라인 북토크 4회차
@@ -356,7 +356,7 @@ URL:https://www.yes24.com/Product/Class
 END:VEVENT
 BEGIN:VEVENT
 UID:7367adcfd5@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261116T160000
 DTEND;TZID=Asia/Seoul:20261116T180000
 SUMMARY:서울대 철학사상연구소 강연 시리즈 (2회) — 박진호
@@ -366,7 +366,7 @@ URL:https://www.snu.ac.kr/snunow/events?bbsidx=177470&md=v
 END:VEVENT
 BEGIN:VEVENT
 UID:eb75e54c4c@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261117T140000
 DTEND;TZID=Asia/Seoul:20261117T160000
 SUMMARY:종로도서관 개관기념일 특강 「당신의 계절을 시로 쓰다」 (2강)
@@ -376,7 +376,7 @@ URL:http://enews.sen.go.kr/news/view.do?bbsSn=192371&step1=6&step2=1
 END:VEVENT
 BEGIN:VEVENT
 UID:99216f5572@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261117T193000
 DTEND;TZID=Asia/Seoul:20261117T213000
 SUMMARY:[클래스24] 『매일 쓰는 문장이 나를 만든다』 한석준 저자 북토크
@@ -386,7 +386,7 @@ URL:https://www.yes24.com/Product/Class
 END:VEVENT
 BEGIN:VEVENT
 UID:483bfb8120@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261117T193000
 DTEND;TZID=Asia/Seoul:20261117T210000
 SUMMARY:보라토크 — 박혜란
@@ -396,7 +396,7 @@ URL:https://store.kyobobook.co.kr/culture/bora-show/873
 END:VEVENT
 BEGIN:VEVENT
 UID:f5e4d08aec@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261118T103000
 DTEND;TZID=Asia/Seoul:20261118T123000
 SUMMARY:2026 강서 문화 아카데미 — 11월 강좌
@@ -406,7 +406,7 @@ URL:https://www.heraldk.com/article/2026021214020220252
 END:VEVENT
 BEGIN:VEVENT
 UID:074f553bfb@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:편집자의 세 번 읽기 (3회) — 김준섭 편집자
@@ -416,7 +416,7 @@ URL:https://www.newscj.com/news/articleView.html?idxno=3438999
 END:VEVENT
 BEGIN:VEVENT
 UID:a628c611be@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:[클래스24] 『역할은 주어지지 않는다』 윤기열 저자 북토크
@@ -426,7 +426,7 @@ URL:https://www.yes24.com/product/author/543343
 END:VEVENT
 BEGIN:VEVENT
 UID:5a10bc3a8e@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:[클래스24] 『재무덕후 이재용의 숫자로 기업 읽기』 이재용 저자 북토크
@@ -436,7 +436,7 @@ URL:https://www.yes24.com/Product/Class
 END:VEVENT
 BEGIN:VEVENT
 UID:7ea016b79c@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261119T150000
 DTEND;TZID=Asia/Seoul:20261119T170000
 SUMMARY:한성대 기초학문 특강 ③ 독문학 — 김누리 ‘독일역사의 특수성과 독일문학의 내면성’
@@ -446,7 +446,7 @@ URL:https://hansung.ac.kr/bbs/hansung/2127/225257/artclView.do
 END:VEVENT
 BEGIN:VEVENT
 UID:b5fd0aa4fc@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261119T190000
 DTEND;TZID=Asia/Seoul:20261119T210000
 SUMMARY:김금희 작가 북 콘서트 — 각자의 트랙에서 『첫 여름\, 완주』
@@ -456,7 +456,7 @@ URL:https://www.gukjenews.com/news/articleView.html?idxno=3734757
 END:VEVENT
 BEGIN:VEVENT
 UID:d796ea0644@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261119T190000
 DTEND;TZID=Asia/Seoul:20261119T200000
 SUMMARY:교보문고 이지은 작가 랜선 팬사인회
@@ -466,7 +466,7 @@ URL:https://event.kyobobook.co.kr/detail/250206
 END:VEVENT
 BEGIN:VEVENT
 UID:9f71b3b23e@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:[클래스24] 『엄지 중독』 이시훈 저자 강연회
@@ -476,7 +476,7 @@ URL:https://www.yes24.com/product/author/383684
 END:VEVENT
 BEGIN:VEVENT
 UID:a5d1877c27@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261120T173000
 DTEND;TZID=Asia/Seoul:20261120T193000
 SUMMARY:독산도서관 ‘가을밤 작가 힙톡’ — 아동문학 작가 북토크 (11월 20일)
@@ -486,7 +486,7 @@ URL:https://www.specialtimes.co.kr/news/articleView.html?idxno=474158
 END:VEVENT
 BEGIN:VEVENT
 UID:443f522d1d@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261120T190000
 DTEND;TZID=Asia/Seoul:20261120T210000
 SUMMARY:편혜영 작가 음악 북토크 — 『새들의 사회성』
@@ -496,7 +496,7 @@ URL:https://www.gangnam.go.kr/office/longlearn/board/longlearn_11/2909/view.do
 END:VEVENT
 BEGIN:VEVENT
 UID:32e020ff99@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:[클래스24] 『재무덕후 이재용의 숫자로 기업 읽기』 이재용 저자 북토크 (창비서교빌딩)
@@ -506,7 +506,7 @@ URL:https://www.yes24.com/Product/Class
 END:VEVENT
 BEGIN:VEVENT
 UID:f68f867c30@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261123T200000
 DTEND;TZID=Asia/Seoul:20261123T210000
 SUMMARY:힙독클럽 고전 강연 — 신종호 『노인과 바다』
@@ -516,7 +516,7 @@ URL:https://maily.so/hipdokclub/posts/w6ovxl87zk5
 END:VEVENT
 BEGIN:VEVENT
 UID:8905430ade@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261124T140000
 DTEND;TZID=Asia/Seoul:20261124T160000
 SUMMARY:종로도서관 개관기념일 특강 「당신의 계절을 시로 쓰다」 (3강)
@@ -526,7 +526,7 @@ URL:http://enews.sen.go.kr/news/view.do?bbsSn=192371&step1=6&step2=1
 END:VEVENT
 BEGIN:VEVENT
 UID:fd4f31abfc@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261124T160000
 DTEND;TZID=Asia/Seoul:20261124T180000
 SUMMARY:서울대 철학사상연구소 강연 시리즈 (3회) — 오민환
@@ -536,7 +536,7 @@ URL:https://www.snu.ac.kr/snunow/events?bbsidx=177470&md=v
 END:VEVENT
 BEGIN:VEVENT
 UID:57bc9b63e8@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261125T193000
 DTEND;TZID=Asia/Seoul:20261125T213000
 SUMMARY:2026 명강의Big10 - 정재승
@@ -546,7 +546,7 @@ URL:https://store.kyobobook.co.kr/culture/lecture-top-ten
 END:VEVENT
 BEGIN:VEVENT
 UID:2a383f416d@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:영화로운 인문산책 (2026 하반기) — 11월 강좌
@@ -556,7 +556,7 @@ URL:https://www.ddm.go.kr/reserve/selectLctreList.do?key=3249
 END:VEVENT
 BEGIN:VEVENT
 UID:3ee03848e3@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261126T133000
 DTEND;TZID=Asia/Seoul:20261126T153000
 SUMMARY:알라딘 북콘서트
@@ -566,7 +566,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:706078e701@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261126T150000
 DTEND;TZID=Asia/Seoul:20261126T170000
 SUMMARY:한성대 기초학문 특강 ④ 서양고전 — 김헌 ‘호메로스 『오뒷세이아』’
@@ -576,7 +576,7 @@ URL:https://hansung.ac.kr/bbs/hansung/2127/225257/artclView.do
 END:VEVENT
 BEGIN:VEVENT
 UID:b58fb45053@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261126T190000
 DTEND;TZID=Asia/Seoul:20261126T210000
 SUMMARY:알라딘 홍성욱 북토크
@@ -586,7 +586,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:04d52a55bc@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261127T193000
 DTEND;TZID=Asia/Seoul:20261127T213000
 SUMMARY:보라토크 - 에드윈 킴x이서원 편
@@ -596,7 +596,7 @@ URL:https://store.kyobobook.co.kr/culture/bora-show
 END:VEVENT
 BEGIN:VEVENT
 UID:d8aef4b925@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:서로의 독자가 되는 법 — 정지아 × 김기창
@@ -606,7 +606,7 @@ URL:https://www.newscj.com/news/articleView.html?idxno=3438999
 END:VEVENT
 BEGIN:VEVENT
 UID:32a91e9d08@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:김혼비 작가 북토크: 순간을 문장으로 남기는 법
@@ -616,7 +616,7 @@ URL:https://www.gdlibrary.or.kr/ja/main
 END:VEVENT
 BEGIN:VEVENT
 UID:b8be0c3ed2@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261128T103000
 DTEND;TZID=Asia/Seoul:20261128T120000
 SUMMARY:강남구립논현도서관 작가의 서재 — 이반디 작가와의 만남
@@ -626,7 +626,7 @@ URL:https://www.gangnam.go.kr/office/longlearn/board/longlearn_11/2909/view.do
 END:VEVENT
 BEGIN:VEVENT
 UID:e508abc626@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261128T190000
 DTEND;TZID=Asia/Seoul:20261128T200000
 SUMMARY:『공예가의 생각』 출간 기념 북토크
@@ -636,7 +636,7 @@ URL:https://event.kyobobook.co.kr/detail/250312
 END:VEVENT
 BEGIN:VEVENT
 UID:a41e46bcda@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:서로의 독자가 되는 법 — 강화길 × 임솔아\, 여성 서사
@@ -646,7 +646,7 @@ URL:https://www.newscj.com/news/articleView.html?idxno=3438999
 END:VEVENT
 BEGIN:VEVENT
 UID:cb91457d33@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261130T160000
 DTEND;TZID=Asia/Seoul:20261130T180000
 SUMMARY:서울대 철학사상연구소 강연 시리즈 (4회) — Nikolaj Jang Lee Linding Pedersen
@@ -656,7 +656,7 @@ URL:https://www.snu.ac.kr/snunow/events?bbsidx=177470&md=v
 END:VEVENT
 BEGIN:VEVENT
 UID:0fd3104b83@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261130T193000
 DTEND;TZID=Asia/Seoul:20261130T213000
 SUMMARY:알라딘 유수연 X 김혼비 북토크
@@ -666,7 +666,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:f1481b4cbb@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:문학으로 모이는 방법들 2026 라운드테이블 — ‘한국문학\, 위기를 대하는 태도’
@@ -676,7 +676,7 @@ URL:https://www.newswire.co.kr/newsRead.php?no=1044259
 END:VEVENT
 BEGIN:VEVENT
 UID:caa9b22467@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261202T100000
 DTEND;TZID=Asia/Seoul:20261202T120000
 SUMMARY:청주기적의도서관 제26회 도서관 학교 — 그림책이 들려주는 삶의 자리 (2/4회)
@@ -686,7 +686,7 @@ URL:https://www.newsis.com/view/NISX20261103_0003852809
 END:VEVENT
 BEGIN:VEVENT
 UID:90982d4b4b@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261202T140000
 DTEND;TZID=Asia/Seoul:20261202T175000
 SUMMARY:2026 연세노벨위크 문학 심포지엄
@@ -696,7 +696,7 @@ URL:https://event-us.kr/yonseinobelweek/event/139571
 END:VEVENT
 BEGIN:VEVENT
 UID:b0df9c9dbe@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261202T190000
 DTEND;TZID=Asia/Seoul:20261202T210000
 SUMMARY:알라딘 신진욱×토마스 그룸케 대담
@@ -706,7 +706,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:3a4905d8c5@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261202T193000
 DTEND;TZID=Asia/Seoul:20261202T213000
 SUMMARY:보라특강 김학렬(빠숑) 편
@@ -716,7 +716,7 @@ URL:https://store.kyobobook.co.kr/culture/bora-show
 END:VEVENT
 BEGIN:VEVENT
 UID:2a256a5b1a@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261203T190000
 DTEND;TZID=Asia/Seoul:20261203T204000
 SUMMARY:용인중앙도서관 클라이맥스 인문학 특강 5강 — 김규범 ‘인생의 다음 계절을 위한 고전’
@@ -726,7 +726,7 @@ URL:http://www.lecturernews.com/news/articleView.html?idxno=214375
 END:VEVENT
 BEGIN:VEVENT
 UID:cf8fd30e80@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261204T150000
 DTEND;TZID=Asia/Seoul:20261204T170000
 SUMMARY:알라딘 김종영 북콘서트
@@ -736,7 +736,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:90a7b5b8b3@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261205T150000
 DTEND;TZID=Asia/Seoul:20261205T170000
 SUMMARY:세종교육문화원 특별강연 — 한다혜 ‘트렌드 코리아 2027’
@@ -746,7 +746,7 @@ URL:https://www.ggilbo.com/news/articleView.html?idxno=1195305
 END:VEVENT
 BEGIN:VEVENT
 UID:a3d179ece8@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261207T160000
 DTEND;TZID=Asia/Seoul:20261207T180000
 SUMMARY:서울대 철학사상연구소 AI 강좌 — 김현섭 ‘The Ethics and Politics of Friendship with AI’
@@ -756,7 +756,7 @@ URL:https://www.snu.ac.kr/snunow/events
 END:VEVENT
 BEGIN:VEVENT
 UID:3b12efc941@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261207T190000
 DTEND;TZID=Asia/Seoul:20261207T210000
 SUMMARY:오디오매거진 <월간 강유원> 오프라인 강연
@@ -766,7 +766,7 @@ URL:https://aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:6c9f3ac264@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261207T190000
 DTEND;TZID=Asia/Seoul:20261207T210000
 SUMMARY:알라딘 김난도 북토크
@@ -776,7 +776,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:f80a505631@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261208T190000
 DTEND;TZID=Asia/Seoul:20261208T210000
 SUMMARY:알라딘 임옥희 X 정멜멜 북토크
@@ -786,7 +786,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:809e1abf3c@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261209T100000
 DTEND;TZID=Asia/Seoul:20261209T120000
 SUMMARY:청주기적의도서관 제26회 도서관 학교 — 그림책이 들려주는 삶의 자리 (3/4회)
@@ -796,7 +796,7 @@ URL:https://www.newsis.com/view/NISX20261103_0003852809
 END:VEVENT
 BEGIN:VEVENT
 UID:a18f76758d@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261209T200000
 DTEND;TZID=Asia/Seoul:20261209T213000
 SUMMARY:보라토크 - 조승우 편
@@ -806,7 +806,7 @@ URL:https://store.kyobobook.co.kr/culture/bora-show/880
 END:VEVENT
 BEGIN:VEVENT
 UID:2a1febbeed@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261210T190000
 DTEND;TZID=Asia/Seoul:20261210T210000
 SUMMARY:청주 인문학 강좌 '무심 지혜의 언덕' 2강 — 진성수 ‘인생의 흐름을 읽다’(주역)
@@ -816,7 +816,7 @@ URL:https://www.goodmorningcc.com/news/articleView.html?idxno=456277
 END:VEVENT
 BEGIN:VEVENT
 UID:9ee3cb0038@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261210T190000
 DTEND;TZID=Asia/Seoul:20261210T210000
 SUMMARY:알라딘 김현우 X 하승우 북토크
@@ -826,7 +826,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4710b120@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261210T193000
 DTEND;TZID=Asia/Seoul:20261210T213000
 SUMMARY:알라딘 조승리 X 이다혜 북토크 — 쌉쌀한 이별맛 맥주
@@ -836,7 +836,7 @@ URL:https://www.aladin.co.kr/events/wevent.aspx?EventId=318846
 END:VEVENT
 BEGIN:VEVENT
 UID:88f1d2e73d@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261210T194000
 DTEND;TZID=Asia/Seoul:20261210T214000
 SUMMARY:보라토크 - 공백 편
@@ -846,7 +846,7 @@ URL:https://store.kyobobook.co.kr/culture/bora-show
 END:VEVENT
 BEGIN:VEVENT
 UID:6ac653ff3a@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261211T190000
 DTEND;TZID=Asia/Seoul:20261211T210000
 SUMMARY:알라딘 민지형 X 수신지 X 박현진 북토크
@@ -856,7 +856,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:f4f15e0891@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261212T140000
 DTEND;TZID=Asia/Seoul:20261212T160000
 SUMMARY:알라딘 민지형 X 서윤빈 X 심완선 북토크
@@ -866,7 +866,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:f26d56e324@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:노은도서관 특별강연 — 한다혜 ‘트렌드 코리아 2027’
@@ -876,7 +876,7 @@ URL:https://www.ccdn.co.kr/news/articleView.html?idxno=1110990
 END:VEVENT
 BEGIN:VEVENT
 UID:23b1bd5cae@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261213T140000
 DTEND;TZID=Asia/Seoul:20261213T160000
 SUMMARY:은평구립도서관 특강 — 금준경 ‘인공지능(AI) 시대\, 우리는 무엇을 고민해야 할까’
@@ -886,7 +886,7 @@ URL:https://www.yugacrew.com/news/eunpyeong-library-lecture-ai-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:1feeed322e@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261214T160000
 DTEND;TZID=Asia/Seoul:20261214T180000
 SUMMARY:서울대 철학사상연구소 AI 강좌 — 김지현 ‘Integrity Matters: AI와 함께 무엇이 되어갈 것인가’
@@ -896,7 +896,7 @@ URL:https://www.snu.ac.kr/snunow/events?bbsidx=177470&md=v
 END:VEVENT
 BEGIN:VEVENT
 UID:fab858fa12@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261214T193000
 DTEND;TZID=Asia/Seoul:20261214T213000
 SUMMARY:보라토크 - 반휘은 편
@@ -906,7 +906,7 @@ URL:https://store.kyobobook.co.kr/culture/bora-show
 END:VEVENT
 BEGIN:VEVENT
 UID:db65b6fc2e@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261215T193000
 DTEND;TZID=Asia/Seoul:20261215T213000
 SUMMARY:알라딘 조민진 X 정여울 북토크 — 그림 같은 말
@@ -915,8 +915,18 @@ DESCRIPTION:『그림 같은 말』 출간 기념 저자 대담. 신청 11/24~12
 URL:https://www.aladin.co.kr/events/wevent.aspx?EventId=318755
 END:VEVENT
 BEGIN:VEVENT
+UID:7602036d17@booktalk-calendar
+DTSTAMP:20261210T235231Z
+DTSTART;TZID=Asia/Seoul:20261215T193000
+DTEND;TZID=Asia/Seoul:20261215T213000
+SUMMARY:예스24 목동점 『파도를 타는 사람』 김훈종 저자 북토크
+LOCATION:서울 예스24 목동점
+DESCRIPTION:변화의 시대에 나를 지키며 유연하게 나아가기 위한 동양철학 이야기.\n연사: 김훈종\n『파도를 타는 사람』\n예스24 캘린더에서 응모\nhttps://m.yes24.com/yescalendar
+URL:https://m.yes24.com/yescalendar
+END:VEVENT
+BEGIN:VEVENT
 UID:6842bba82e@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261215T193000
 DTEND;TZID=Asia/Seoul:20261215T213000
 SUMMARY:알라딘 1인 출판 대담회
@@ -926,7 +936,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:e87677cc9f@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261215T193000
 DTEND;TZID=Asia/Seoul:20261215T213000
 SUMMARY:알라딘 리니 북토크
@@ -936,7 +946,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:aa2ac6ffc1@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261215T200000
 DTEND;TZID=Asia/Seoul:20261215T220000
 SUMMARY:예스24 페이지&스테이지 Vol.4 — 듄 북토크
@@ -946,7 +956,7 @@ URL:https://www.womennews.co.kr/news/articleView.html?idxno=285390
 END:VEVENT
 BEGIN:VEVENT
 UID:82578f330f@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T120000
 SUMMARY:청주기적의도서관 제26회 도서관 학교 — 그림책이 들려주는 삶의 자리 (4/4회)
@@ -956,7 +966,7 @@ URL:https://www.newsis.com/view/NISX20261103_0003852809
 END:VEVENT
 BEGIN:VEVENT
 UID:3cd4adbbbe@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261216T103000
 DTEND;TZID=Asia/Seoul:20261216T123000
 SUMMARY:2026 강서 문화 아카데미 — 12월 강좌
@@ -966,7 +976,7 @@ URL:https://www.heraldk.com/article/2026021214020220252
 END:VEVENT
 BEGIN:VEVENT
 UID:64253ee5e8@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261216T190000
 DTEND;TZID=Asia/Seoul:20261216T210000
 SUMMARY:알라딘 김하종 신부님 북토크
@@ -976,7 +986,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:eb92492806@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261216T193000
 DTEND;TZID=Asia/Seoul:20261216T213000
 SUMMARY:알라딘 <쇠락의 두 가지 유형> <수호자들> 온라인 북토크
@@ -986,7 +996,7 @@ URL:https://www.aladin.co.kr/events/wevent.aspx?EventId=318828
 END:VEVENT
 BEGIN:VEVENT
 UID:aa4f22fe61@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261216T193000
 DTEND;TZID=Asia/Seoul:20261216T213000
 SUMMARY:알라딘 이은희 북토크
@@ -995,8 +1005,18 @@ DESCRIPTION:연사: 이은희\n알라딘 이벤트 페이지에서 신청\nhttps
 URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:9dd5b08d43@booktalk-calendar
+DTSTAMP:20261210T235231Z
+DTSTART;TZID=Asia/Seoul:20261216T200000
+DTEND;TZID=Asia/Seoul:20261216T220000
+SUMMARY:성해나 작가×성현아 평론가 딥토크 — 일일 반출록
+LOCATION:서울 문학살롱 초고
+DESCRIPTION:소설가 성해나와 평론가 성현아가 신간 『일일 반출록』을 두고 나누는 출간 기념 대담.\n연사: 성해나\, 성현아\n『일일 반출록』\n알라딘 이벤트 페이지에서 신청(12/10~12/13)\nhttps://www.aladin.co.kr/events/wevent.aspx?EventId=319544
+URL:https://www.aladin.co.kr/events/wevent.aspx?EventId=319544
+END:VEVENT
+BEGIN:VEVENT
 UID:b1e848dd93@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261217T190000
 DTEND;TZID=Asia/Seoul:20261217T210000
 SUMMARY:알라딘 허윤정 북토크 — 환자가 눈앞에 있었음
@@ -1005,8 +1025,18 @@ DESCRIPTION:『환자가 눈앞에 있었음』 저자 북토크. 신청 11/24~1
 URL:https://www.aladin.co.kr/events/wevent.aspx?EventId=318756
 END:VEVENT
 BEGIN:VEVENT
+UID:4adfcd2132@booktalk-calendar
+DTSTAMP:20261210T235231Z
+DTSTART;TZID=Asia/Seoul:20261218T193000
+DTEND;TZID=Asia/Seoul:20261218T213000
+SUMMARY:알라딘 김윤희 × 이지현 북토크 — 오늘도 찾았다\, 김윤희
+LOCATION:서울 알라딘빌딩 1층 강연장
+DESCRIPTION:『오늘도 찾았다\, 김윤희』 출간 기념 북토크.\n연사: 김윤희\, 이지현\n『오늘도 찾았다\, 김윤희』\n알라딘 이벤트 페이지에서 신청(12/7~12/15)\nhttps://www.aladin.co.kr/events/wevent.aspx?EventId=319299
+URL:https://www.aladin.co.kr/events/wevent.aspx?EventId=319299
+END:VEVENT
+BEGIN:VEVENT
 UID:abd63f0e5a@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261219T140000
 DTEND;TZID=Asia/Seoul:20261219T160000
 SUMMARY:알라딘 유희경 X 요조 북토크
@@ -1016,7 +1046,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:11fc769001@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261219T140000
 DTEND;TZID=Asia/Seoul:20261219T160000
 SUMMARY:알라딘 출간 기념 저자 강연
@@ -1026,7 +1056,7 @@ URL:https://www.aladin.co.kr/events/wevent_author.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:f014a69fc5@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:한국고전번역교육원 제38차 동계 한문특강
@@ -1036,7 +1066,7 @@ URL:https://www.lecturernews.com/news/articleView.html?idxno=215055
 END:VEVENT
 BEGIN:VEVENT
 UID:55d7df941c@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261222T190000
 DTEND;TZID=Asia/Seoul:20261222T203000
 SUMMARY:월간 나답게 토킹 12월호 — 이주열·류태섭 ‘계산된 모험’
@@ -1046,7 +1076,7 @@ URL:https://www.yugacrew.com/news/readytostart-booktalk
 END:VEVENT
 BEGIN:VEVENT
 UID:aed9fef0af@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261223T193000
 DTEND;TZID=Asia/Seoul:20261223T210000
 SUMMARY:헤지스×카페꼼마 겨울밤 낭독회 — 김영하
@@ -1056,7 +1086,7 @@ URL:https://www.insight.co.kr/news/195813
 END:VEVENT
 BEGIN:VEVENT
 UID:858f75231a@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:서울책보고 겨울 프로그램 북토크 — 박소령 ‘실패를 통과하는 일’
@@ -1066,7 +1096,7 @@ URL:https://mediahub.seoul.go.kr/archives/2016583
 END:VEVENT
 BEGIN:VEVENT
 UID:b3c6793c16@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;TZID=Asia/Seoul:20261224T200000
 DTEND;TZID=Asia/Seoul:20261224T220000
 SUMMARY:싱어송라이터 장재인 북콘서트 — 율콘(YULCON) 두 번째 무대
@@ -1075,13 +1105,53 @@ DESCRIPTION:'읽고\, 듣고\, 쓰고\, 노래하는 삶'을 주제로 첫 산�
 URL:https://www.womennews.co.kr/news/articleView.html?idxno=285390
 END:VEVENT
 BEGIN:VEVENT
+UID:d3971ad8c6@booktalk-calendar
+DTSTAMP:20261210T235231Z
+DTSTART;TZID=Asia/Seoul:20261226T160000
+DTEND;TZID=Asia/Seoul:20261226T180000
+SUMMARY:알라딘 박이은실 북토크 — 우리는 모두 에코페미니스트가 되어야 합니다
+LOCATION:서울 여성문화이론연구소 백수남홀
+DESCRIPTION:에코페미니즘을 다룬 신간 출간 기념 북토크.\n연사: 박이은실\n『우리는 모두 에코페미니스트가 되어야 합니다』\n알라딘 이벤트 페이지에서 신청(12/10~12/23)\nhttps://www.aladin.co.kr/events/wevent.aspx?EventId=319528
+URL:https://www.aladin.co.kr/events/wevent.aspx?EventId=319528
+END:VEVENT
+BEGIN:VEVENT
+UID:5cbc8c0742@booktalk-calendar
+DTSTAMP:20261210T235231Z
+DTSTART;TZID=Asia/Seoul:20270103T140000
+DTEND;TZID=Asia/Seoul:20270103T153000
+SUMMARY:보라키즈 '정재승' 편
+LOCATION:서울 광화문 교보빌딩 23층 대산홀
+DESCRIPTION:온 가족이 함께하는 어린이 대상 북토크.\n연사: 정재승\n교보문고 문화공간 페이지에서 신청\nhttps://store.kyobobook.co.kr/culture/bora-show
+URL:https://store.kyobobook.co.kr/culture/bora-show
+END:VEVENT
+BEGIN:VEVENT
+UID:0a56bf8eff@booktalk-calendar
+DTSTAMP:20261210T235231Z
+DTSTART;TZID=Asia/Seoul:20270109T140000
+DTEND;TZID=Asia/Seoul:20270109T162000
+SUMMARY:보라쇼 '송길영' 편
+LOCATION:서울 광화문 교보빌딩 23층 대산홀
+DESCRIPTION:저자 강연과 공연을 한자리에서 즐기는 북뮤직 콘서트.\n연사: 송길영\n교보문고 문화공간 페이지에서 신청\nhttps://store.kyobobook.co.kr/culture/bora-show
+URL:https://store.kyobobook.co.kr/culture/bora-show
+END:VEVENT
+BEGIN:VEVENT
 UID:d68b81be77@booktalk-calendar
-DTSTAMP:20261209T235254Z
+DTSTAMP:20261210T235231Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:서울책보고 북토크 — 문유석 ‘나로 살 결심’
 LOCATION:서울 서울책보고
 DESCRIPTION:서울책보고 겨울 프로그램으로 문유석 작가가 독자와 만나 이야기를 나눈다.\n연사: 문유석\n『나로 살 결심』\n서울책보고 인스타그램 프로필 링크\nhttps://mediahub.seoul.go.kr/archives/2016583
 URL:https://mediahub.seoul.go.kr/archives/2016583
+END:VEVENT
+BEGIN:VEVENT
+UID:1022ec27bd@booktalk-calendar
+DTSTAMP:20261210T235231Z
+DTSTART;TZID=Asia/Seoul:20270131T140000
+DTEND;TZID=Asia/Seoul:20270131T153000
+SUMMARY:보라키즈 '이석원' 편
+LOCATION:서울 롯데시네마 월드타워점
+DESCRIPTION:온 가족이 함께하는 어린이 대상 북토크.\n연사: 이석원\n교보문고 문화공간 페이지에서 신청\nhttps://store.kyobobook.co.kr/culture/bora-show
+URL:https://store.kyobobook.co.kr/culture/bora-show
 END:VEVENT
 END:VCALENDAR

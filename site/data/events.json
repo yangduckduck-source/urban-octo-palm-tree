@@ -1,15 +1,15 @@
 {
  "meta": {
-  "updated_at": "2026-12-10T08:52+09:00",
+  "updated_at": "2026-12-11T08:52+09:00",
   "runs": [
    {
-    "mission": "서울 대형 구립도서관 강연",
-    "found": 1,
-    "kept": 1
+    "mission": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+    "found": 7,
+    "kept": 7
    }
   ],
-  "count": 108,
-  "added": 1
+  "count": 115,
+  "added": 7
  },
  "events": [
   {
@@ -2871,6 +2871,38 @@
   },
   {
    "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+   "title": "예스24 목동점 『파도를 타는 사람』 김훈종 저자 북토크",
+   "date": "2026-12-15",
+   "start": "19:30",
+   "end": "",
+   "city": "서울",
+   "venue": "예스24 목동점",
+   "speakers": [
+    "김훈종"
+   ],
+   "book": "파도를 타는 사람",
+   "categories": [
+    "철학",
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "예스24 캘린더에서 응모",
+   "url": "https://m.yes24.com/yescalendar",
+   "summary": "변화의 시대에 나를 지키며 유연하게 나아가기 위한 동양철학 이야기.",
+   "confidence": "확정",
+   "relevance": 0.6,
+   "speaker_weight": 0.45,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "id": "7602036d17",
+   "score": 66
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
    "title": "알라딘 1인 출판 대담회",
    "date": "2026-12-15",
    "start": "19:30",
@@ -3111,6 +3143,38 @@
   },
   {
    "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+   "title": "성해나 작가×성현아 평론가 딥토크 — 일일 반출록",
+   "date": "2026-12-16",
+   "start": "20:00",
+   "end": "",
+   "city": "서울",
+   "venue": "문학살롱 초고",
+   "speakers": [
+    "성해나",
+    "성현아"
+   ],
+   "book": "일일 반출록",
+   "categories": [
+    "문학"
+   ],
+   "format": "대담",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "알라딘 이벤트 페이지에서 신청(12/10~12/13)",
+   "url": "https://www.aladin.co.kr/events/wevent.aspx?EventId=319544",
+   "summary": "소설가 성해나와 평론가 성현아가 신간 『일일 반출록』을 두고 나누는 출간 기념 대담.",
+   "confidence": "확정",
+   "relevance": 0.9,
+   "speaker_weight": 0.7,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "id": "9dd5b08d43",
+   "score": 79
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
    "title": "알라딘 허윤정 북토크 — 환자가 눈앞에 있었음",
    "date": "2026-12-17",
    "start": "19:00",
@@ -3138,6 +3202,38 @@
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-28",
    "id": "b1e848dd93",
+   "score": 49
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+   "title": "알라딘 김윤희 × 이지현 북토크 — 오늘도 찾았다, 김윤희",
+   "date": "2026-12-18",
+   "start": "19:30",
+   "end": "",
+   "city": "서울",
+   "venue": "알라딘빌딩 1층 강연장",
+   "speakers": [
+    "김윤희",
+    "이지현"
+   ],
+   "book": "오늘도 찾았다, 김윤희",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "알라딘 이벤트 페이지에서 신청(12/7~12/15)",
+   "url": "https://www.aladin.co.kr/events/wevent.aspx?EventId=319299",
+   "summary": "『오늘도 찾았다, 김윤희』 출간 기념 북토크.",
+   "confidence": "확정",
+   "relevance": 0.4,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "id": "4adfcd2132",
    "score": 49
   },
   {
@@ -3358,6 +3454,99 @@
    "score": 65
   },
   {
+   "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+   "title": "알라딘 박이은실 북토크 — 우리는 모두 에코페미니스트가 되어야 합니다",
+   "date": "2026-12-26",
+   "start": "16:00",
+   "end": "",
+   "city": "서울",
+   "venue": "여성문화이론연구소 백수남홀",
+   "speakers": [
+    "박이은실"
+   ],
+   "book": "우리는 모두 에코페미니스트가 되어야 합니다",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "알라딘 이벤트 페이지에서 신청(12/10~12/23)",
+   "url": "https://www.aladin.co.kr/events/wevent.aspx?EventId=319528",
+   "summary": "에코페미니즘을 다룬 신간 출간 기념 북토크.",
+   "confidence": "확정",
+   "relevance": 0.55,
+   "speaker_weight": 0.5,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "id": "d3971ad8c6",
+   "score": 54
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+   "title": "보라키즈 '정재승' 편",
+   "date": "2027-01-03",
+   "start": "14:00",
+   "end": "15:30",
+   "city": "서울",
+   "venue": "광화문 교보빌딩 23층 대산홀",
+   "speakers": [
+    "정재승"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "어린이",
+   "festival": "",
+   "price": "유료",
+   "price_note": "",
+   "registration": "교보문고 문화공간 페이지에서 신청",
+   "url": "https://store.kyobobook.co.kr/culture/bora-show",
+   "summary": "온 가족이 함께하는 어린이 대상 북토크.",
+   "confidence": "확정",
+   "relevance": 0.15,
+   "speaker_weight": 0.6,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "id": "5cbc8c0742",
+   "score": 7
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+   "title": "보라쇼 '송길영' 편",
+   "date": "2027-01-09",
+   "start": "14:00",
+   "end": "16:20",
+   "city": "서울",
+   "venue": "광화문 교보빌딩 23층 대산홀",
+   "speakers": [
+    "송길영"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "강연",
+   "audience": "누구나",
+   "festival": "",
+   "price": "유료",
+   "price_note": "",
+   "registration": "교보문고 문화공간 페이지에서 신청",
+   "url": "https://store.kyobobook.co.kr/culture/bora-show",
+   "summary": "저자 강연과 공연을 한자리에서 즐기는 북뮤직 콘서트.",
+   "confidence": "확정",
+   "relevance": 0.4,
+   "speaker_weight": 0.55,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "id": "0a56bf8eff",
+   "score": 50
+  },
+  {
    "source": "서울 서점 북토크",
    "title": "서울책보고 북토크 — 문유석 ‘나로 살 결심’",
    "date": "2027-01-15",
@@ -3388,6 +3577,37 @@
    "last_seen": "2026-12-08",
    "id": "d68b81be77",
    "score": 66
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+   "title": "보라키즈 '이석원' 편",
+   "date": "2027-01-31",
+   "start": "14:00",
+   "end": "15:30",
+   "city": "서울",
+   "venue": "롯데시네마 월드타워점",
+   "speakers": [
+    "이석원"
+   ],
+   "book": "",
+   "categories": [
+    "문학"
+   ],
+   "format": "북토크",
+   "audience": "어린이",
+   "festival": "",
+   "price": "유료",
+   "price_note": "",
+   "registration": "교보문고 문화공간 페이지에서 신청",
+   "url": "https://store.kyobobook.co.kr/culture/bora-show",
+   "summary": "온 가족이 함께하는 어린이 대상 북토크.",
+   "confidence": "확정",
+   "relevance": 0.2,
+   "speaker_weight": 0.5,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "id": "1022ec27bd",
+   "score": 16
   }
  ]
 }
