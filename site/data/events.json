@@ -1,42 +1,17 @@
 {
  "meta": {
-  "updated_at": "2026-12-13T08:51+09:00",
-  "runs": [],
+  "updated_at": "2026-12-14T08:51+09:00",
+  "runs": [
+   {
+    "mission": "서울 도서관 강연",
+    "found": 1,
+    "kept": 1
+   }
+  ],
   "count": 110,
-  "added": 0
+  "added": 1
  },
  "events": [
-  {
-   "source": "예스24·알라딘 작가와의 만남",
-   "title": "소복이 북토크 『엄마가 도망갔다』",
-   "date": "2026-10-29",
-   "start": "19:00",
-   "city": "서울",
-   "venue": "알라딘 주최 (장소는 이벤트 페이지 확인)",
-   "speakers": [
-    "소복이"
-   ],
-   "book": "엄마가 도망갔다",
-   "categories": [
-    "문학"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "price": "미확인",
-   "registration": "알라딘 작가와의 만남 응모 (10.12~10.28)",
-   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
-   "summary": "만화가 소복이가 자전적 이야기를 그림과 글로 옮기는 과정을 들려준다.",
-   "confidence": "확정",
-   "relevance": 0.65,
-   "speaker_weight": 0.55,
-   "end": "",
-   "festival": "",
-   "price_note": "",
-   "first_seen": "2026-10-17",
-   "last_seen": "2026-10-17",
-   "id": "b58ab01e09",
-   "score": 67
-  },
   {
    "source": "서울 문학관·문학재단",
    "title": "서울도서관 문학낭독회 — 정여울 「헤르만 헤세와 함께하는 낭독의 밤」",
@@ -2670,6 +2645,35 @@
    "last_seen": "2026-11-24",
    "id": "fab858fa12",
    "score": 45
+  },
+  {
+   "source": "서울 도서관 강연",
+   "title": "서울도서관 세계 도서관 건축 이야기 강연회",
+   "date": "2026-12-15",
+   "start": "19:00",
+   "end": "",
+   "city": "서울",
+   "venue": "서울도서관",
+   "speakers": [],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "강연",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "",
+   "url": "",
+   "summary": "세계 도서관 건축을 소개하는 강연회(12월 9일·15일 오후 7시 두 차례 중 두 번째).",
+   "confidence": "보도",
+   "relevance": 0.35,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "id": "5c70b0d7a3",
+   "score": 43
   },
   {
    "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",

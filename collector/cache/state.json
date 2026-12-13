@@ -7,9 +7,9 @@
  },
  "missions": {
   "대전 도서관 강연": {
-   "cursor": 24,
-   "last_run": "2026-12-12",
-   "last_slot": 739962
+   "cursor": 27,
+   "last_run": "2026-12-14",
+   "last_slot": 739964
   },
   "도서전·독서대전·북페스티벌": {
    "cursor": 42,
@@ -17,19 +17,19 @@
    "last_slot": 739963
   },
   "서울 대형 구립도서관 강연": {
-   "cursor": 24,
-   "last_run": "2026-12-12",
-   "last_slot": 739962
+   "cursor": 27,
+   "last_run": "2026-12-14",
+   "last_slot": 739964
   },
   "서울 도서관 강연": {
-   "cursor": 57,
-   "last_run": "2026-12-12",
-   "last_slot": 739962
+   "cursor": 60,
+   "last_run": "2026-12-14",
+   "last_slot": 739964
   },
   "서울 독립서점·출판사 북토크": {
-   "cursor": 57,
-   "last_run": "2026-12-12",
-   "last_slot": 739962
+   "cursor": 60,
+   "last_run": "2026-12-14",
+   "last_slot": 739964
   },
   "서울 문학관·문학재단": {
    "cursor": 42,
@@ -37,14 +37,14 @@
    "last_slot": 739963
   },
   "서울 서점 북토크": {
-   "cursor": 105,
-   "last_run": "2026-12-13",
-   "last_slot": 739963
+   "cursor": 108,
+   "last_run": "2026-12-14",
+   "last_slot": 739964
   },
   "서울 철학·인문 강좌": {
-   "cursor": 57,
-   "last_run": "2026-12-12",
-   "last_slot": 739962
+   "cursor": 60,
+   "last_run": "2026-12-14",
+   "last_slot": 739964
   },
   "세종 도서관·문화 강연": {
    "cursor": 18,
@@ -52,24 +52,24 @@
    "last_slot": 739963
   },
   "예스24·알라딘·교보 작가와의 만남": {
-   "cursor": 51,
-   "last_run": "2026-12-13",
-   "last_slot": 739963
+   "cursor": 54,
+   "last_run": "2026-12-14",
+   "last_slot": 739964
   },
   "온라인 북토크·강연": {
-   "cursor": 57,
-   "last_run": "2026-12-12",
-   "last_slot": 739962
+   "cursor": 60,
+   "last_run": "2026-12-14",
+   "last_slot": 739964
   },
   "지방 도서관 게시판 직접 열람": {
-   "cursor": 56,
-   "last_run": "2026-12-13",
-   "last_slot": 739963
+   "cursor": 60,
+   "last_run": "2026-12-14",
+   "last_slot": 739964
   },
   "청주 도서관·문화기관": {
-   "cursor": 45,
-   "last_run": "2026-12-12",
-   "last_slot": 739962
+   "cursor": 48,
+   "last_run": "2026-12-14",
+   "last_slot": 739964
   },
   "청주·충북 문학": {
    "cursor": 42,
@@ -328,7 +328,13 @@
   "https://weekly.hankooki.com/news/articleView.html?idxno=7198449",
   "https://www.ccreview.co.kr/news/articleView.html?idxno=365018",
   "https://www.newsworker.co.kr/news/articleView.html?idxno=519319",
-  "http://www.dtnews24.com/news/articleView.html?idxno=818367"
+  "http://www.dtnews24.com/news/articleView.html?idxno=818367",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3780640",
+  "https://www.dynews.co.kr/news/articleView.html?idxno=878182",
+  "https://www.ccdailynews.com/news/articleView.html?idxno=2456286",
+  "https://www.betanews.net/article/view/beta202612130011",
+  "https://www.inews365.com/news/article.html?no=947620",
+  "https://www.iusm.co.kr/news/articleView.html?idxno=1071590"
  ],
  "verified": {
   "04d52a55bc": "2026-11-26",
@@ -380,6 +386,7 @@
   "d8aef4b925": "2026-11-20",
   "e508abc626": "2026-11-21",
   "e87677cc9f": "2026-12-08",
+  "f014a69fc5": "2026-12-14",
   "f1481b4cbb": "2026-11-23",
   "f26d56e324": "2026-12-07",
   "f4f15e0891": "2026-12-05",
