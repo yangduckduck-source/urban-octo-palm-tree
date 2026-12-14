@@ -1,79 +1,11 @@
 {
  "meta": {
-  "updated_at": "2026-12-14T08:51+09:00",
-  "runs": [
-   {
-    "mission": "서울 도서관 강연",
-    "found": 1,
-    "kept": 1
-   }
-  ],
-  "count": 110,
-  "added": 1
+  "updated_at": "2026-12-15T08:51+09:00",
+  "runs": [],
+  "count": 108,
+  "added": 0
  },
  "events": [
-  {
-   "source": "서울 문학관·문학재단",
-   "title": "서울도서관 문학낭독회 — 정여울 「헤르만 헤세와 함께하는 낭독의 밤」",
-   "date": "2026-10-30",
-   "start": "19:00",
-   "end": "20:30",
-   "city": "서울",
-   "venue": "서울도서관 생각마루",
-   "speakers": [
-    "정여울"
-   ],
-   "book": "",
-   "categories": [
-    "문학"
-   ],
-   "format": "낭독회",
-   "audience": "성인",
-   "festival": "서울 문화의 밤 ‘문화로 야금야금’",
-   "price": "미확인",
-   "price_note": "한 보도는 11/6 시작 스탬프 투어의 마지막 순서로 소개해 날짜 확인 필요",
-   "registration": "서울도서관 누리집 선착순 50명 (10/21부터)",
-   "url": "https://lib.seoul.go.kr/",
-   "summary": "정여울 작가와 헤르만 헤세의 문장을 소리 내어 읽고, 이어지는 강연에서 그 문장 속 방황과 성장의 이야기를 나누는 밤.",
-   "confidence": "보도",
-   "relevance": 0.82,
-   "speaker_weight": 0.7,
-   "first_seen": "2026-10-29",
-   "last_seen": "2026-10-29",
-   "id": "92cd7de67b",
-   "score": 75
-  },
-  {
-   "source": "서울 도서관 강연",
-   "title": "황보름 작가와의 만남 『윗집 부부』 (작가 힙톡)",
-   "date": "2026-10-30",
-   "start": "19:00",
-   "end": "",
-   "city": "서울",
-   "venue": "은평구립 내를 건너서 숲으로 도서관 1층",
-   "speakers": [
-    "황보름"
-   ],
-   "book": "윗집 부부",
-   "categories": [
-    "문학"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "도서관 누리집 선착순 신청 (주민 70명)",
-   "url": "https://www.jungbunews.com/news/articleView.html?idxno=2775723",
-   "summary": "『어서 오세요, 휴남동 서점입니다』의 황보름 작가가 신작 『윗집 부부』를 쓰게 된 계기와 인물이 태어난 과정을 들려준다. 서울형 ‘작가 힙톡’ 사업.",
-   "confidence": "보도",
-   "relevance": 0.8,
-   "speaker_weight": 0.7,
-   "first_seen": "2026-10-29",
-   "last_seen": "2026-10-29",
-   "id": "28e74bfd20",
-   "score": 69
-  },
   {
    "source": "예스24·알라딘 작가와의 만남",
    "title": "[클래스24] 『콕 찔려도, 탱탱한 마음』 김해선 선생님 북토크",
