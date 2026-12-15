@@ -34,9 +34,9 @@
    "last_slot": 739964
   },
   "서울 독립서점·출판사 북토크": {
-   "cursor": 60,
-   "last_run": "2026-12-14",
-   "last_slot": 739964
+   "cursor": 63,
+   "last_run": "2026-12-16",
+   "last_slot": 739966
   },
   "서울 문학관·문학재단": {
    "cursor": 42,
@@ -44,9 +44,9 @@
    "last_slot": 739963
   },
   "서울 서점 북토크": {
-   "cursor": 111,
-   "last_run": "2026-12-15",
-   "last_slot": 739965
+   "cursor": 114,
+   "last_run": "2026-12-16",
+   "last_slot": 739966
   },
   "서울 철학·인문 강좌": {
    "cursor": 60,
@@ -69,9 +69,9 @@
    "last_slot": 739964
   },
   "지방 도서관 게시판 직접 열람": {
-   "cursor": 64,
-   "last_run": "2026-12-15",
-   "last_slot": 739965
+   "cursor": 68,
+   "last_run": "2026-12-16",
+   "last_slot": 739966
   },
   "청주 도서관·문화기관": {
    "cursor": 48,
@@ -353,7 +353,20 @@
   "https://www.ibabynews.com/news/articleView.html?idxno=158253",
   "http://www.samdailbo.com/news/articleView.html?idxno=273884",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261211001515164",
-  "https://www.lecturernews.com/news/articleView.html?idxno=215405"
+  "https://www.lecturernews.com/news/articleView.html?idxno=215405",
+  "https://www.edaily.co.kr/News/Read?newsId=01259526645679176&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article",
+  "https://www.dynews.co.kr/news/articleView.html?idxno=878521",
+  "https://www.gosiweek.com/article/1065597045973746",
+  "https://www.jibs.co.kr/news/articles/articlesDetail/68677?feed=na",
+  "https://www.g-enews.com/view.php?ud=202612141309126036c35228d2f5_1",
+  "https://www.dailian.co.kr/news/view/1726539/?sc=Naver",
+  "https://www.hankookilbo.com/news/article/A2026121517580001887?did=NA",
+  "https://www.livesnews.com/news/article.html?no=67117",
+  "https://www.jemin.com/news/articleView.html?idxno=852035",
+  "https://www.joongangenews.com/news/articleView.html?idxno=571226",
+  "https://www.newsmap.co.kr/news/articleView.html?idxno=6881",
+  "https://www.socialvalue.kr/news/view/1065596131163914",
+  "https://www.newspim.com/news/view/20261207000814"
  ],
  "verified": {
   "04d52a55bc": "2026-11-26",
@@ -382,6 +395,7 @@
   "6c9f3ac264": "2026-11-30",
   "809e1abf3c": "2026-12-04",
   "82578f330f": "2026-12-09",
+  "858f75231a": "2026-12-16",
   "88f1d2e73d": "2026-12-06",
   "8ac6f1937b": "2026-11-03",
   "8b24ee87c1": "2026-11-03",
@@ -397,6 +411,7 @@
   "aa2ac6ffc1": "2026-12-10",
   "aa4f22fe61": "2026-12-09",
   "abd63f0e5a": "2026-12-12",
+  "aed9fef0af": "2026-12-16",
   "b0df9c9dbe": "2026-11-25",
   "b58fb45053": "2026-11-26",
   "b5fd0aa4fc": "2026-11-16",

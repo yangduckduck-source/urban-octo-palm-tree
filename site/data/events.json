@@ -1,136 +1,22 @@
 {
  "meta": {
-  "updated_at": "2026-12-15T08:51+09:00",
-  "runs": [],
-  "count": 108,
-  "added": 0
+  "updated_at": "2026-12-16T08:51+09:00",
+  "runs": [
+   {
+    "mission": "재확인",
+    "found": 1,
+    "kept": 1
+   },
+   {
+    "mission": "뉴스",
+    "found": 1,
+    "kept": 1
+   }
+  ],
+  "count": 105,
+  "added": 1
  },
  "events": [
-  {
-   "source": "예스24·알라딘 작가와의 만남",
-   "title": "[클래스24] 『콕 찔려도, 탱탱한 마음』 김해선 선생님 북토크",
-   "date": "2026-10-31",
-   "start": "13:00",
-   "end": "14:00",
-   "city": "서울",
-   "venue": "예스24 강서NC점",
-   "speakers": [
-    "김해선"
-   ],
-   "book": "콕 찔려도, 탱탱한 마음",
-   "categories": [
-    "문학"
-   ],
-   "format": "북토크",
-   "audience": "어린이",
-   "festival": "",
-   "price": "무료",
-   "price_note": "사전 응모 후 추첨 20팀 (어린이 1명당 보호자 1명)",
-   "registration": "예스24 이벤트 페이지에서 응모 (9/23~10/29)",
-   "url": "https://event.yes24.com/class?eventNo=276764",
-   "summary": "초등교사이자 그림책 작가인 김해선이 그림책 『콕 찔려도, 탱탱한 마음』을 들고 아이들과 마음 지키기를 이야기하는 북토크.",
-   "confidence": "확정",
-   "relevance": 0.15,
-   "speaker_weight": 0.3,
-   "first_seen": "2026-10-26",
-   "last_seen": "2026-10-26",
-   "id": "c7c8623cfc",
-   "score": 12
-  },
-  {
-   "source": "예스24·알라딘 작가와의 만남",
-   "title": "윤윤구 북토크 『2028 대한민국 대학입시 트렌드』",
-   "date": "2026-10-31",
-   "start": "14:00",
-   "end": "",
-   "city": "서울",
-   "venue": "알라딘빌딩 1층 강연장",
-   "speakers": [
-    "윤윤구"
-   ],
-   "book": "2028 대한민국 대학입시 트렌드",
-   "categories": [
-    "인문"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "알라딘 작가와의 만남 페이지에서 신청 (9/22~10/27, 마감)",
-   "url": "https://aladin.co.kr/events/wevent_author.aspx",
-   "summary": "EBS 입시설명회 강사 윤윤구가 2028 대입 개편과 입시 전략을 설명하는 알라딘 북토크. 학부모·수험생 대상.",
-   "confidence": "확정",
-   "relevance": 0.1,
-   "speaker_weight": 0.3,
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-10-28",
-   "id": "ef7beabab2",
-   "score": 41
-  },
-  {
-   "source": "서울 서점 북토크",
-   "title": "보라키즈 — 김경일 편",
-   "date": "2026-10-31",
-   "start": "14:00",
-   "end": "15:30",
-   "city": "서울",
-   "venue": "광화문 교보빌딩 23층 대산홀",
-   "speakers": [
-    "김경일"
-   ],
-   "book": "",
-   "categories": [
-    "인문"
-   ],
-   "format": "강연",
-   "audience": "가족",
-   "festival": "",
-   "price": "유료",
-   "price_note": "",
-   "registration": "교보문고 보라강연 페이지에서 신청",
-   "url": "https://store.kyobobook.co.kr/culture/bora-show",
-   "summary": "교보문고의 초등 고학년·가족 대상 강연 시리즈 보라키즈. 인지심리학자 김경일이 강연한다.",
-   "confidence": "확정",
-   "relevance": 0.25,
-   "speaker_weight": 0.6,
-   "first_seen": "2026-10-18",
-   "last_seen": "2026-10-26",
-   "id": "98b853dde5",
-   "score": 35
-  },
-  {
-   "title": "책읽는청주 20주년 — 문유석 『나로 살 결심』",
-   "date": "2026-10-31",
-   "start": "14:30",
-   "end": "",
-   "city": "청주",
-   "venue": "청주시립도서관",
-   "speakers": [
-    "문유석"
-   ],
-   "book": "나로 살 결심",
-   "categories": [
-    "인문",
-    "문학"
-   ],
-   "format": "북토크",
-   "audience": "제한",
-   "festival": "책읽는청주 20주년 어울림 한마당",
-   "price": "무료",
-   "price_note": "",
-   "registration": "10.14(수) 10:00부터 청주시립도서관 누리집 선착순 (청주시민 대상)",
-   "url": "https://www.krcom.co.kr/news/articleView.html?idxno=240112",
-   "summary": "판사 출신 작가 문유석이 에세이 『나로 살 결심』을 두고 시민과 만난다.",
-   "confidence": "확정",
-   "relevance": 0.7,
-   "speaker_weight": 0.75,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "8afc445d90",
-   "score": 61
-  },
   {
    "source": "서울 문학관·문학재단",
    "title": "시 읽는 서울지하철 — 2호선 객실 시 낭송 & 시청역 파이널 버스킹",
@@ -3161,7 +3047,7 @@
    "score": 77
   },
   {
-   "source": "도서전·독서대전·북페스티벌",
+   "source": "재확인",
    "title": "서울책보고 겨울 프로그램 북토크 — 박소령 ‘실패를 통과하는 일’",
    "date": "2026-12-23",
    "start": "",
@@ -3178,18 +3064,18 @@
    "format": "북토크",
    "audience": "성인",
    "festival": "형형색책 ‘기록.zip’",
-   "price": "미확인",
+   "price": "무료",
    "price_note": "",
-   "registration": "서울책보고 인스타그램 프로필 링크",
+   "registration": "서울책보고 인스타그램 프로필 링크로 신청",
    "url": "https://mediahub.seoul.go.kr/archives/2016583",
-   "summary": "서울책보고 겨울 프로그램 ‘기록.zip’ 연계, 박소령 작가가 실패의 경험을 주제로 독자와 만나는 북토크.",
-   "confidence": "보도",
+   "summary": "전 퍼블리 대표 박소령 작가가 독자와 만나는 겨울 북토크.",
+   "confidence": "확정",
    "relevance": 0.5,
-   "speaker_weight": 0.4,
+   "speaker_weight": 0.5,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-16",
    "id": "858f75231a",
-   "score": 51
+   "score": 55
   },
   {
    "source": "서울 서점 북토크",
@@ -3254,6 +3140,37 @@
    "last_seen": "2026-12-11",
    "id": "d3971ad8c6",
    "score": 54
+  },
+  {
+   "source": "뉴스",
+   "title": "영풍문고 박태웅 저자 초청 북토크",
+   "date": "2026-12-29",
+   "start": "19:00",
+   "end": "",
+   "city": "서울",
+   "venue": "영풍문고 여의도IFC몰점 갤러리 아카이브",
+   "speakers": [
+    "박태웅"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "12/25까지 영풍문고 온라인몰 컬처 페이지에서 사전 신청",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=571226",
+   "summary": "기술 가속 시대의 국가·사회·인간의 역할과 AI 네이티브 정부의 조건을 다루는 북토크.",
+   "confidence": "보도",
+   "relevance": 0.3,
+   "speaker_weight": 0.5,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "id": "3c0d9c30aa",
+   "score": 46
   },
   {
    "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
