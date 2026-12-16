@@ -1,57 +1,17 @@
 {
  "meta": {
-  "updated_at": "2026-12-16T08:51+09:00",
+  "updated_at": "2026-12-17T08:52+09:00",
   "runs": [
    {
     "mission": "재확인",
     "found": 1,
     "kept": 1
-   },
-   {
-    "mission": "뉴스",
-    "found": 1,
-    "kept": 1
    }
   ],
-  "count": 105,
-  "added": 1
+  "count": 104,
+  "added": 0
  },
  "events": [
-  {
-   "source": "서울 문학관·문학재단",
-   "title": "시 읽는 서울지하철 — 2호선 객실 시 낭송 & 시청역 파이널 버스킹",
-   "date": "2026-11-01",
-   "start": "12:00",
-   "end": "14:10",
-   "city": "서울",
-   "venue": "지하철 2호선 객실 특설무대 → 서울갤러리 (시청역)",
-   "speakers": [
-    "나태주",
-    "도종환",
-    "신달자",
-    "박준",
-    "박정자"
-   ],
-   "book": "",
-   "categories": [
-    "문학"
-   ],
-   "format": "낭독회",
-   "audience": "누구나",
-   "festival": "시의 날",
-   "price": "무료",
-   "price_note": "",
-   "registration": "별도 신청 정보 없음 (문의: 문학의 집·서울)",
-   "url": "https://news.seoul.go.kr/gov/archives/581721",
-   "summary": "시인들이 달리는 2호선 객실 특설무대에서 자작시를 낭송하고, 시청역 서울갤러리에서 마지막 버스킹으로 이어지는 시 축제.",
-   "confidence": "확정",
-   "relevance": 0.8,
-   "speaker_weight": 0.85,
-   "first_seen": "2026-10-29",
-   "last_seen": "2026-10-30",
-   "id": "f4678a8f4d",
-   "score": 78
-  },
   {
    "source": "청주·충북 문학",
    "title": "제2회 유네스코 세계 시 낭송대회 본선",
@@ -3078,7 +3038,7 @@
    "score": 55
   },
   {
-   "source": "서울 서점 북토크",
+   "source": "재확인",
    "title": "싱어송라이터 장재인 북콘서트 — 율콘(YULCON) 두 번째 무대",
    "date": "2026-12-24",
    "start": "20:00",
@@ -3101,14 +3061,14 @@
    "price_note": "",
    "registration": "",
    "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285390",
-   "summary": "'읽고, 듣고, 쓰고, 노래하는 삶'을 주제로 첫 산문집을 쓴 계기를 이제야 시인과 나누고 라이브 무대와 사인회를 여는 자리.",
-   "confidence": "보도",
+   "summary": "첫 산문집을 주제로 시인과 대담하고 책 속 문장을 함께 읽은 뒤 라이브 연주와 사인회가 이어지는 크리스마스이브 북콘서트. 140석.",
+   "confidence": "확정",
    "relevance": 0.5,
    "speaker_weight": 0.4,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-17",
    "id": "b3c6793c16",
-   "score": 65
+   "score": 70
   },
   {
    "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
