@@ -1,77 +1,11 @@
 {
  "meta": {
-  "updated_at": "2026-12-17T08:52+09:00",
-  "runs": [
-   {
-    "mission": "재확인",
-    "found": 1,
-    "kept": 1
-   }
-  ],
-  "count": 104,
+  "updated_at": "2026-12-18T08:51+09:00",
+  "runs": [],
+  "count": 102,
   "added": 0
  },
  "events": [
-  {
-   "source": "청주·충북 문학",
-   "title": "제2회 유네스코 세계 시 낭송대회 본선",
-   "date": "2026-11-02",
-   "start": "14:00",
-   "end": "",
-   "city": "청주",
-   "venue": "충북문학관 강당 (청주시 상당구 가덕면 은행상야로 427)",
-   "speakers": [],
-   "book": "",
-   "categories": [
-    "문학"
-   ],
-   "format": "낭독회",
-   "audience": "누구나",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "참가 접수는 10/1 마감, 관람 조건은 공고에 없음",
-   "registration": "참가 접수 마감. 문의는 (사)한국유네스코 충북협회 네이버 카페",
-   "url": "https://www.theteams.kr/activities/page/338012/lc",
-   "summary": "(사)한국유네스코 충북협회가 여는 시 낭송대회 본선. 예선을 통과한 참가자들이 직지·아리랑 같은 문화유산을 다룬 시를 낭송한다.",
-   "confidence": "보도",
-   "relevance": 0.5,
-   "speaker_weight": 0.3,
-   "first_seen": "2026-10-17",
-   "last_seen": "2026-10-17",
-   "id": "871d92867a",
-   "score": 54
-  },
-  {
-   "source": "서울 철학·인문 강좌",
-   "start": "16:00",
-   "end": "18:00",
-   "city": "서울",
-   "venue": "서울대학교 철학사상연구소 (관악캠퍼스 6동 403호)",
-   "book": "",
-   "format": "강연",
-   "audience": "성인",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "서울대 철학사상연구소 공지 참고",
-   "url": "https://www.snu.ac.kr/snunow/events?bbsidx=177470&md=v",
-   "confidence": "확정",
-   "speaker_weight": 0.5,
-   "title": "서울대 철학사상연구소 강연 시리즈 (1회) — 천현득 ‘블랙박스와 더불어 사유하기’",
-   "date": "2026-11-02",
-   "speakers": [
-    "천현득"
-   ],
-   "categories": [
-    "철학"
-   ],
-   "relevance": 0.75,
-   "summary": "서울대 과학학과 천현득 교수가 AI 같은 블랙박스 시스템과 더불어 생각한다는 것이 무엇인지 묻는 강연. 6회 시리즈(11/2~12/14)의 첫 회.",
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-10-28",
-   "id": "f8471c5127",
-   "score": 68
-  },
   {
    "source": "서울 서점 북토크",
    "title": "2026 세계작가와의 대화 — 데이먼 갤것 × 박혜진 ‘마음과 마음을 잇는 마법: 책의 목소리’",
