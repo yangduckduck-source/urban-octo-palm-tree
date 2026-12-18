@@ -1,43 +1,17 @@
 {
  "meta": {
-  "updated_at": "2026-12-18T08:51+09:00",
-  "runs": [],
+  "updated_at": "2026-12-19T08:52+09:00",
+  "runs": [
+   {
+    "mission": "최근 한 달 지역·온라인 뉴스",
+    "found": 1,
+    "kept": 1
+   }
+  ],
   "count": 102,
-  "added": 0
+  "added": 1
  },
  "events": [
-  {
-   "source": "서울 서점 북토크",
-   "title": "2026 세계작가와의 대화 — 데이먼 갤것 × 박혜진 ‘마음과 마음을 잇는 마법: 책의 목소리’",
-   "date": "2026-11-03",
-   "start": "19:00",
-   "end": "21:00",
-   "city": "서울",
-   "venue": "광화문 교보빌딩 23층 대산홀",
-   "speakers": [
-    "데이먼 갤것",
-    "박혜진"
-   ],
-   "book": "",
-   "categories": [
-    "문학"
-   ],
-   "format": "대담",
-   "audience": "누구나",
-   "festival": "",
-   "price": "무료",
-   "price_note": "120명, 1인 2매, 한·영 동시통역",
-   "registration": "교보문고·대산문화재단 누리집에서 선착순 사전 신청 (보도상 10/26 마감)",
-   "url": "https://store.kyobobook.co.kr/culture/classic-list",
-   "summary": "대산문화재단과 교보문고가 부커상 수상 작가인 남아공 소설가 데이먼 갤것을 초청한다. 해외문학 편집자 박혜진과 ‘책의 목소리’를 주제로 대담한다.",
-   "confidence": "확정",
-   "relevance": 0.9,
-   "speaker_weight": 0.95,
-   "first_seen": "2026-10-22",
-   "last_seen": "2026-10-22",
-   "id": "e1c20291d2",
-   "score": 82
-  },
   {
    "title": "편집자의 세 번 읽기 (1회) — 김준섭 편집자",
    "date": "2026-11-04",
@@ -3127,6 +3101,39 @@
    "last_seen": "2026-12-11",
    "id": "0a56bf8eff",
    "score": 50
+  },
+  {
+   "source": "최근 한 달 지역·온라인 뉴스",
+   "title": "세종사이버대 제4회 창작 토크 콘서트 — 소설가 정지아 ‘구체적인 삶, 아름다운 소설’",
+   "date": "2027-01-09",
+   "start": "15:00",
+   "end": "17:00",
+   "city": "세종",
+   "venue": "세종사이버대학교 대양AI센터 B205",
+   "speakers": [
+    "정지아",
+    "김상혁"
+   ],
+   "book": "찌니주의보",
+   "categories": [
+    "문학",
+    "글쓰기"
+   ],
+   "format": "북토크",
+   "audience": "누구나",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "",
+   "url": "https://www.veritas-a.com/news/articleView.html?idxno=644002",
+   "summary": "『아버지의 해방일지』 작가 정지아가 신작 『찌니주의보』의 구상·집필·탈고 과정과 30여 년 작품 활동을 이야기한다. 사회는 문예창작학과 김상혁 교수. 현장 80명 내외.",
+   "confidence": "보도",
+   "relevance": 0.9,
+   "speaker_weight": 0.8,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "id": "bf6f6c266c",
+   "score": 81
   },
   {
    "source": "서울 서점 북토크",
