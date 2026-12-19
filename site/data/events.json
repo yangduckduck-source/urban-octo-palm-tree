@@ -1,80 +1,17 @@
 {
  "meta": {
-  "updated_at": "2026-12-19T08:52+09:00",
+  "updated_at": "2026-12-20T08:05+09:00",
   "runs": [
    {
-    "mission": "최근 한 달 지역·온라인 뉴스",
+    "mission": "사용자 제보 (마음산책 X)",
     "found": 1,
     "kept": 1
    }
   ],
-  "count": 102,
+  "count": 101,
   "added": 1
  },
  "events": [
-  {
-   "title": "편집자의 세 번 읽기 (1회) — 김준섭 편집자",
-   "date": "2026-11-04",
-   "start": "",
-   "end": "",
-   "city": "서울",
-   "venue": "서울문화예술교육센터 용산",
-   "speakers": [
-    "김준섭"
-   ],
-   "book": "",
-   "categories": [
-    "글쓰기",
-    "문학"
-   ],
-   "format": "워크숍",
-   "audience": "성인",
-   "festival": "문학으로 모이는 방법들 2026",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "서울문화재단 누리집·연희문학창작촌 인스타그램(@artspace_yeonhui)에서 안내 (서울시민예술학교 협력, 3회 연속)",
-   "url": "https://www.newscj.com/news/articleView.html?idxno=3438999",
-   "summary": "한겨레출판 편집자와 웹진 ‘비유’ 수록작을 편집자의 눈으로 세 번 읽는다. 원고를 보는 시선을 배우는 자리.",
-   "confidence": "보도",
-   "relevance": 0.93,
-   "speaker_weight": 0.5,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "8ac6f1937b",
-   "score": 80
-  },
-  {
-   "title": "퇴근길 스몰토크 — 도종환 시인",
-   "date": "2026-11-04",
-   "start": "",
-   "end": "",
-   "city": "청주",
-   "venue": "청주 문화지구 일원",
-   "speakers": [
-    "도종환"
-   ],
-   "book": "",
-   "categories": [
-    "문학"
-   ],
-   "format": "강연",
-   "audience": "성인",
-   "festival": "",
-   "price": "무료",
-   "price_note": "",
-   "registration": "",
-   "url": "http://www.cctimes.kr/news/articleView.html?idxno=929890",
-   "summary": "‘가을에 시작(詩作)하세요’ 시리즈 마지막 무대. 시인의 강연과 공연.",
-   "confidence": "보도",
-   "relevance": 0.78,
-   "speaker_weight": 0.8,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "8b24ee87c1",
-   "score": 68
-  },
   {
    "source": "서울 철학·인문 강좌",
    "start": "15:00",
@@ -3008,6 +2945,38 @@
    "last_seen": "2026-12-11",
    "id": "d3971ad8c6",
    "score": 54
+  },
+  {
+   "source": "사용자 제보 (마음산책 X)",
+   "title": "신형철 연말 특강 「이제, 우리에게 예술이란 무엇인가」",
+   "date": "2026-12-28",
+   "start": "19:30",
+   "end": "21:30",
+   "city": "서울",
+   "venue": "마음폴짝홀 (마포구 잔다리로3안길 20, 지하 1층) · 유튜브 라이브 병행",
+   "speakers": [
+    "신형철"
+   ],
+   "book": "",
+   "categories": [
+    "문학",
+    "인문"
+   ],
+   "format": "강연",
+   "audience": "성인",
+   "festival": "",
+   "price": "유료",
+   "price_note": "오프라인 2만 원(선착순 80명, 현재 대기 마감) · 온라인 1만 원",
+   "registration": "12/14~강연일, 구글 폼 신청 후 입금 순 선착순 (https://forms.gle/qcZXvy9mYQdZGfmt7)",
+   "url": "https://x.com/maumsanchaek/status/2132287002678804682",
+   "summary": "평론가 신형철이 마음산책의 공간 마음폴짝홀에서 '이제 우리에게 예술이란 무엇인가'를 묻는 연말 강연. 오프라인은 마감, 온라인 신청 가능.",
+   "confidence": "확정",
+   "relevance": 0.95,
+   "speaker_weight": 0.95,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "id": "80984955e9",
+   "score": 81
   },
   {
    "source": "뉴스",
