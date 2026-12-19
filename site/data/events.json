@@ -1,15 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-20T08:05+09:00",
-  "runs": [
-   {
-    "mission": "사용자 제보 (마음산책 X)",
-    "found": 1,
-    "kept": 1
-   }
-  ],
+  "updated_at": "2026-12-20T08:52+09:00",
+  "runs": [],
   "count": 101,
-  "added": 1
+  "added": 0
  },
  "events": [
   {
