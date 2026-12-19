@@ -1,0 +1,28 @@
+name: SNS 수집 점검
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 출판사 X 계정 타임라인 읽기 점검
+        run: |
+          python3 - <<'PY'
+          import urllib.request, json, re, time
+          UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+          for h in ["maumsanchaek", "munhakdongne", "changbi_books", "minumsa_books", "moonji_books", "eunhaengnamu", "nanda_books", "achimdal"]:
+              u = f"https://syndication.twitter.com/srv/timeline-profile/screen-name/{h}"
+              try:
+                  b = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20).read().decode("utf-8", "ignore")
+                  m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', b, re.S)
+                  ents = json.loads(m.group(1))["props"]["pageProps"]["timeline"]["entries"] if m else []
+                  print("OK", h, len(ents))
+                  for e in ents[:3]:
+                      tw = e.get("content", {}).get("tweet", {})
+                      print("   ", tw.get("created_at"), tw.get("full_text", "")[:90].replace("\n", " "))
+              except Exception as exc:
+                  print("ERR", h, str(exc)[:80])
+              time.sleep(3)
+          PY
