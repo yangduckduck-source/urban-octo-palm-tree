@@ -1,105 +1,11 @@
 {
  "meta": {
-  "updated_at": "2026-12-20T08:52+09:00",
+  "updated_at": "2026-12-21T08:51+09:00",
   "runs": [],
-  "count": 101,
+  "count": 98,
   "added": 0
  },
  "events": [
-  {
-   "source": "서울 철학·인문 강좌",
-   "start": "15:00",
-   "end": "17:00",
-   "city": "서울",
-   "festival": "한성대 인문학 살롱: 시간을 넘어, 인간을 이해하다",
-   "audience": "누구나",
-   "price": "무료",
-   "price_note": "선착순 기념품",
-   "url": "https://hansung.ac.kr/bbs/hansung/2127/225257/artclView.do",
-   "confidence": "확정",
-   "format": "강연",
-   "book": "",
-   "title": "한성대 기초학문 특강 ① 역사학 — 홍용진 ‘근대 유럽 역사’",
-   "date": "2026-11-05",
-   "venue": "한성대학교 상상관 12층 컨퍼런스홀",
-   "speakers": [
-    "홍용진"
-   ],
-   "categories": [
-    "인문"
-   ],
-   "relevance": 0.5,
-   "speaker_weight": 0.3,
-   "registration": "구글 폼·포스터 QR 신청 (11/3 자정 마감)",
-   "summary": "고려대 홍용진 교수의 근대 유럽사 강연. 재학생과 지역 주민 모두 참여할 수 있다.",
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-10-28",
-   "id": "598b6c9522",
-   "score": 52
-  },
-  {
-   "title": "학부대학 명사 특강 — 정세랑",
-   "date": "2026-11-05",
-   "start": "16:00",
-   "end": "18:00",
-   "city": "서울",
-   "venue": "서울대학교 220동 203호",
-   "speakers": [
-    "정세랑"
-   ],
-   "book": "",
-   "categories": [
-    "문학",
-    "글쓰기"
-   ],
-   "format": "강연",
-   "audience": "제한",
-   "festival": "",
-   "price": "무료",
-   "price_note": "",
-   "registration": "",
-   "url": "https://cls.snu.ac.kr/notice/?mod=document&uid=80366",
-   "summary": "정세랑 작가의 읽기와 쓰기에 관한 특강. 재학생 대상 안내라 외부인 참여 가능 여부 확인 필요.",
-   "confidence": "확정",
-   "relevance": 0.85,
-   "speaker_weight": 0.85,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "9c71792718",
-   "score": 64
-  },
-  {
-   "source": "예스24·알라딘 작가와의 만남",
-   "title": "김윤경 북토크 『가르친다는 건 곧 사랑한다는 것』",
-   "date": "2026-11-05",
-   "start": "19:30",
-   "end": "",
-   "city": "서울",
-   "venue": "알라딘빌딩 1층 강연장",
-   "speakers": [
-    "김윤경"
-   ],
-   "book": "가르친다는 건 곧 사랑한다는 것",
-   "categories": [
-    "인문"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "알라딘 작가와의 만남 페이지에서 신청 (10/1~11/1)",
-   "url": "https://aladin.co.kr/events/wevent_author.aspx",
-   "summary": "가르치는 일과 사랑을 다룬 에세이의 김윤경 작가 북토크.",
-   "confidence": "확정",
-   "relevance": 0.45,
-   "speaker_weight": 0.5,
-   "first_seen": "2026-10-17",
-   "last_seen": "2026-10-18",
-   "id": "7545745739",
-   "score": 54
-  },
   {
    "source": "서울 서점 북토크",
    "start": "17:30",
