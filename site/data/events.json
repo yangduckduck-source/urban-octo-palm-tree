@@ -1,106 +1,17 @@
 {
  "meta": {
-  "updated_at": "2026-12-22T08:52+09:00",
-  "runs": [],
-  "count": 93,
-  "added": 0
+  "updated_at": "2026-12-23T08:54+09:00",
+  "runs": [
+   {
+    "mission": "예스24·알라딘·교보 작가와의 만남",
+    "found": 14,
+    "kept": 14
+   }
+  ],
+  "count": 104,
+  "added": 14
  },
  "events": [
-  {
-   "source": "예스24·알라딘 작가와의 만남",
-   "title": "[클래스24] 『실전 시황 트레이딩』 이진호 북토크",
-   "date": "2026-11-07",
-   "start": "14:00",
-   "end": "16:00",
-   "city": "서울",
-   "venue": "포스코타워 역삼 3층 이벤트홀",
-   "speakers": [
-    "이진호",
-    "수급만쥬왕"
-   ],
-   "book": "실전 시황 트레이딩",
-   "categories": [
-    "인문"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "festival": "",
-   "price": "유료",
-   "price_note": "10,000원",
-   "registration": "예스24 클래스24에서 신청 (10/13~11/5)",
-   "url": "https://www.yes24.com/Product/Class",
-   "summary": "주식 트레이딩서 『실전 시황 트레이딩』의 이진호(디앤서) 저자가 여는 클래스24 북토크. 투자·재테크 주제.",
-   "confidence": "확정",
-   "relevance": 0.1,
-   "speaker_weight": 0.3,
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-10-26",
-   "id": "e397af0ce5",
-   "score": 41
-  },
-  {
-   "source": "서울 철학·인문 강좌",
-   "title": "예술의전당 인문아카데미 공연 연계 과정 — 테네시 윌리엄스의 <유리동물원> : 우리들의 자화상",
-   "date": "2026-11-07",
-   "start": "15:00",
-   "end": "17:00",
-   "city": "서울",
-   "venue": "예술의전당 오페라하우스 4층 컨퍼런스홀",
-   "speakers": [
-    "강태경"
-   ],
-   "book": "유리동물원 (테네시 윌리엄스)",
-   "categories": [
-    "문학",
-    "인문"
-   ],
-   "format": "강연",
-   "audience": "성인",
-   "festival": "",
-   "price": "유료",
-   "price_note": "수강료 30,000원, 수강생은 연극 <유리동물원> 티켓 35% 할인",
-   "registration": "예술의전당 아카데미 누리집에서 접수 (~11/7), 문의 02-580-1614",
-   "url": "https://www.sac.or.kr/site/main/board/academy_stats/318796",
-   "summary": "이화여대 영어영문학부 강태경 교수가 테네시 윌리엄스의 희곡 『유리동물원』을 깊이 읽는 공연 연계 강의. 토월정통연극 <유리동물원>을 보기 전에 작품을 미리 읽어 두는 자리다.",
-   "confidence": "확정",
-   "relevance": 0.75,
-   "speaker_weight": 0.5,
-   "first_seen": "2026-10-23",
-   "last_seen": "2026-10-23",
-   "id": "b902ab30dc",
-   "score": 68
-  },
-  {
-   "source": "예스24·알라딘 작가와의 만남",
-   "title": "[클래스24] 이정모 작가 북토크",
-   "date": "2026-11-07",
-   "start": "",
-   "end": "",
-   "city": "서울",
-   "venue": "포스코타워 역삼 3층 이벤트홀",
-   "speakers": [
-    "이정모"
-   ],
-   "book": "",
-   "categories": [
-    "인문"
-   ],
-   "format": "북토크",
-   "audience": "누구나",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "예스24 클래스24 (모집 마감 표시)",
-   "url": "https://www.yes24.com/Product/Class",
-   "summary": "과학 커뮤니케이터 이정모 전 관장의 클래스24 북토크. 클래스24 목록 스니펫에만 나와 추정으로 적는다.",
-   "confidence": "추정",
-   "relevance": 0.3,
-   "speaker_weight": 0.6,
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-10-20",
-   "id": "6873b1c7f2",
-   "score": 37
-  },
   {
    "source": "서울 도서관 강연",
    "title": "종로도서관 개관기념일 특강 「당신의 계절을 시로 쓰다」 (1강)",
@@ -2691,6 +2602,37 @@
    "score": 54
   },
   {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "『10대가 10대에게』 최규담(타라시스) 저자 북토크",
+   "date": "2026-12-27",
+   "start": "14:00",
+   "end": "",
+   "city": "서울",
+   "venue": "예스24 강서NC점",
+   "speakers": [
+    "최규담"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "청소년",
+   "festival": "",
+   "price": "유료",
+   "price_note": "",
+   "registration": "",
+   "url": "https://m.yes24.com/yescalendar",
+   "summary": "예스24 매장 유료 클래스. 응모 12/25까지.",
+   "confidence": "확정",
+   "relevance": 0.1,
+   "speaker_weight": 0.2,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "6e983f63b6",
+   "score": 10
+  },
+  {
    "source": "사용자 제보 (마음산책 X)",
    "title": "신형철 연말 특강 「이제, 우리에게 예술이란 무엇인가」",
    "date": "2026-12-28",
@@ -2754,6 +2696,37 @@
    "score": 46
   },
   {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "『좋은 말에 지쳤습니다』 강은정 저자 북토크",
+   "date": "2026-12-30",
+   "start": "19:00",
+   "end": "",
+   "city": "서울",
+   "venue": "예스24 강서NC점",
+   "speakers": [
+    "강은정"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "",
+   "url": "https://m.yes24.com/yescalendar",
+   "summary": "'내 마음의 주소 찾기'. 응모 12/17~12/27, 발표 12/28.",
+   "confidence": "확정",
+   "relevance": 0.3,
+   "speaker_weight": 0.3,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "4559c621f0",
+   "score": 46
+  },
+  {
    "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
    "title": "보라키즈 '정재승' 편",
    "date": "2027-01-03",
@@ -2785,6 +2758,132 @@
    "score": 7
   },
   {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "이재민 X 최성운 북토크",
+   "date": "2027-01-04",
+   "start": "19:30",
+   "end": "",
+   "city": "서울",
+   "venue": "알라딘빌딩 1층 강연장",
+   "speakers": [
+    "이재민",
+    "최성운"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "알라딘 작가와의 만남 페이지에서 신청",
+   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
+   "summary": "알라딘 작가와의 만남. 신청 12/14~12/31. 주제는 확인 못 함.",
+   "confidence": "확정",
+   "relevance": 0.3,
+   "speaker_weight": 0.3,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "25e61d313a",
+   "score": 46
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "이선영 북토크",
+   "date": "2027-01-07",
+   "start": "19:00",
+   "end": "",
+   "city": "서울",
+   "venue": "책방연희 광화문점 워크룸(종로구)",
+   "speakers": [
+    "이선영"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "알라딘 작가와의 만남 페이지에서 신청",
+   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
+   "summary": "알라딘 작가와의 만남. 신청 12/16~1/3. 주제는 확인 못 함.",
+   "confidence": "확정",
+   "relevance": 0.3,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "2eb5ed0e60",
+   "score": 47
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "김지승 X 이수진 북토크",
+   "date": "2027-01-07",
+   "start": "19:30",
+   "end": "",
+   "city": "서울",
+   "venue": "알라딘빌딩 1층 강연장",
+   "speakers": [
+    "김지승",
+    "이수진"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "알라딘 작가와의 만남 페이지에서 신청",
+   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
+   "summary": "알라딘 작가와의 만남. 신청 12/14~1/3. 주제는 확인 못 함.",
+   "confidence": "확정",
+   "relevance": 0.3,
+   "speaker_weight": 0.3,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "5bd08cf09f",
+   "score": 46
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "김수현 북토크",
+   "date": "2027-01-08",
+   "start": "19:30",
+   "end": "",
+   "city": "서울",
+   "venue": "알라딘빌딩 1층 강연장",
+   "speakers": [
+    "김수현"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "알라딘 작가와의 만남 페이지에서 신청",
+   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
+   "summary": "알라딘 작가와의 만남. 신청 12/16~1/4. 주제는 페이지에서 확인 못 함.",
+   "confidence": "확정",
+   "relevance": 0.3,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "51709d7f7f",
+   "score": 47
+  },
+  {
    "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
    "title": "보라쇼 '송길영' 편",
    "date": "2027-01-09",
@@ -2814,6 +2913,37 @@
    "last_seen": "2026-12-11",
    "id": "0a56bf8eff",
    "score": 50
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "윤영준 북토크",
+   "date": "2027-01-09",
+   "start": "14:00",
+   "end": "",
+   "city": "서울",
+   "venue": "알라딘빌딩 1층 강연장",
+   "speakers": [
+    "윤영준"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "알라딘 작가와의 만남 페이지에서 신청",
+   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
+   "summary": "알라딘 작가와의 만남. 신청 12/15~1/5. 주제는 확인 못 함.",
+   "confidence": "확정",
+   "relevance": 0.2,
+   "speaker_weight": 0.3,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "2cfc9984f5",
+   "score": 44
   },
   {
    "source": "최근 한 달 지역·온라인 뉴스",
@@ -2849,6 +2979,71 @@
    "score": 81
   },
   {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "박수빈 X 권성민 북토크",
+   "date": "2027-01-12",
+   "start": "19:30",
+   "end": "",
+   "city": "서울",
+   "venue": "마포여성동행센터 1층 공간3월8일(마포구)",
+   "speakers": [
+    "박수빈",
+    "권성민"
+   ],
+   "book": "",
+   "categories": [
+    "문학"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "알라딘 작가와의 만남 페이지에서 신청",
+   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
+   "summary": "알라딘 작가와의 만남 행사. 신청 12/21~1/10.",
+   "confidence": "확정",
+   "relevance": 0.5,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "ee11408401",
+   "score": 62
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "밈의 시대, 우리가 열광하는 이야기 — 김경수 X 박인성 북토크",
+   "date": "2027-01-14",
+   "start": "19:30",
+   "end": "",
+   "city": "서울",
+   "venue": "알라딘빌딩 1층 강연장",
+   "speakers": [
+    "김경수",
+    "박인성"
+   ],
+   "book": "",
+   "categories": [
+    "문학",
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "알라딘 작가와의 만남 페이지에서 신청",
+   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
+   "summary": "밈의 시대에 사람들이 열광하는 이야기의 구조를 다루는 북토크. 신청 12/18~1/10.",
+   "confidence": "확정",
+   "relevance": 0.6,
+   "speaker_weight": 0.5,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "66dea39f06",
+   "score": 67
+  },
+  {
    "source": "서울 서점 북토크",
    "title": "서울책보고 북토크 — 문유석 ‘나로 살 결심’",
    "date": "2027-01-15",
@@ -2879,6 +3074,160 @@
    "last_seen": "2026-12-08",
    "id": "d68b81be77",
    "score": 66
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "보라토크 — 류수영 편",
+   "date": "2027-01-16",
+   "start": "14:00",
+   "end": "",
+   "city": "서울",
+   "venue": "광화문 교보빌딩 23층 대산홀",
+   "speakers": [
+    "류수영"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "누구나",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "",
+   "url": "https://store.kyobobook.co.kr/culture/bora-show",
+   "summary": "교보문고 보라토크. 15:30까지.",
+   "confidence": "확정",
+   "relevance": 0.15,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "412b4d8432",
+   "score": 44
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "최인서 X 설재인 북토크",
+   "date": "2027-01-19",
+   "start": "19:00",
+   "end": "",
+   "city": "서울",
+   "venue": "홍대 가온스테이지(마포구)",
+   "speakers": [
+    "최인서",
+    "설재인"
+   ],
+   "book": "",
+   "categories": [
+    "문학"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "알라딘 작가와의 만남 페이지에서 신청",
+   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
+   "summary": "소설가 설재인이 함께하는 알라딘 북토크. 신청 12/16~1/15.",
+   "confidence": "확정",
+   "relevance": 0.7,
+   "speaker_weight": 0.5,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "5b0f8b0e01",
+   "score": 69
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "출간 기념 북콘서트(정동1928 아트센터)",
+   "date": "2027-01-20",
+   "start": "13:30",
+   "end": "",
+   "city": "서울",
+   "venue": "정동1928 아트센터(중구)",
+   "speakers": [],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "미확인",
+   "price_note": "",
+   "registration": "알라딘 작가와의 만남 페이지에서 신청",
+   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
+   "summary": "알라딘 작가와의 만남 목록의 출간 기념 북콘서트. 신청 12/15~1/7. 저자·책은 확인 못 함.",
+   "confidence": "확정",
+   "relevance": 0.2,
+   "speaker_weight": 0.3,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "645104becf",
+   "score": 44
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "보라토크 — 강다은 편",
+   "date": "2027-01-20",
+   "start": "19:30",
+   "end": "",
+   "city": "서울",
+   "venue": "광화문 교보빌딩 23층 대산홀",
+   "speakers": [
+    "강다은"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "",
+   "url": "https://store.kyobobook.co.kr/culture/bora-show",
+   "summary": "교보문고 보라토크. 21:00까지.",
+   "confidence": "확정",
+   "relevance": 0.2,
+   "speaker_weight": 0.3,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "2e878a1326",
+   "score": 44
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남",
+   "title": "보라토크 — 김영훈 편",
+   "date": "2027-01-27",
+   "start": "19:30",
+   "end": "",
+   "city": "서울",
+   "venue": "광화문 교보빌딩 23층 대산홀",
+   "speakers": [
+    "김영훈"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "",
+   "url": "https://store.kyobobook.co.kr/culture/bora-show",
+   "summary": "교보문고 보라토크. 21:00까지.",
+   "confidence": "확정",
+   "relevance": 0.2,
+   "speaker_weight": 0.3,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "id": "5250f8fd2e",
+   "score": 44
   },
   {
    "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
