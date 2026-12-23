@@ -1,15 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-23T08:54+09:00",
-  "runs": [
-   {
-    "mission": "예스24·알라딘·교보 작가와의 만남",
-    "found": 14,
-    "kept": 14
-   }
-  ],
+  "updated_at": "2026-12-24T08:51+09:00",
+  "runs": [],
   "count": 104,
-  "added": 14
+  "added": 0
  },
  "events": [
   {
