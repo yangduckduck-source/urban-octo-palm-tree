@@ -1,72 +1,11 @@
 {
  "meta": {
-  "updated_at": "2026-12-25T08:51+09:00",
+  "updated_at": "2026-12-26T08:51+09:00",
   "runs": [],
-  "count": 104,
+  "count": 102,
   "added": 0
  },
  "events": [
-  {
-   "source": "서울 도서관 강연",
-   "title": "종로도서관 개관기념일 특강 「당신의 계절을 시로 쓰다」 (1강)",
-   "date": "2026-11-10",
-   "start": "14:00",
-   "end": "16:00",
-   "city": "서울",
-   "venue": "서울특별시교육청 종로도서관",
-   "speakers": [],
-   "book": "",
-   "categories": [
-    "글쓰기",
-    "문학"
-   ],
-   "format": "워크숍",
-   "audience": "성인",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "도서관 누리집 신청, 성인·지역주민 30명 (3회 연속 과정)",
-   "url": "http://enews.sen.go.kr/news/view.do?bbsSn=192371&step1=6&step2=1",
-   "summary": "일상의 한 장면을 짧은 시로 옮겨 보고 함께 합평하는 시 창작 특강 1강.",
-   "confidence": "확정",
-   "relevance": 0.88,
-   "speaker_weight": 0.2,
-   "first_seen": "2026-10-29",
-   "last_seen": "2026-10-29",
-   "id": "ae3400f524",
-   "score": 76
-  },
-  {
-   "source": "예스24·알라딘 작가와의 만남",
-   "title": "[클래스24] 『나를 사랑하는 데에도 연습이 필요해』 임가은 저자 북토크",
-   "date": "2026-11-10",
-   "start": "",
-   "end": "",
-   "city": "서울",
-   "venue": "예스24 강서NC점",
-   "speakers": [
-    "임가은"
-   ],
-   "book": "나를 사랑하는 데에도 연습이 필요해",
-   "categories": [
-    "인문"
-   ],
-   "format": "북토크",
-   "audience": "누구나",
-   "festival": "",
-   "price": "무료",
-   "price_note": "참가비 0원 (도서+티켓 세트 23,500원 별도), 행사 3일 전 안내 문자",
-   "registration": "예스24 클래스24에서 신청 (모집 중)",
-   "url": "https://www.yes24.com/Product/Class",
-   "summary": "『거실 육아』를 쓴 임가은 작가가 신간 『나를 사랑하는 데에도 연습이 필요해』(그림 백주현)를 들고 여는 클래스24 북토크.",
-   "confidence": "확정",
-   "relevance": 0.35,
-   "speaker_weight": 0.4,
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-10-19",
-   "id": "07ee1698ef",
-   "score": 46
-  },
   {
    "source": "서울 도서관 강연",
    "title": "성동구립도서관 문화가 있는 날 김헌 작가와의 만남 — 『오뒷세이아』가 오늘 우리에게 묻다",
