@@ -1,75 +1,11 @@
 {
  "meta": {
-  "updated_at": "2026-12-26T08:51+09:00",
+  "updated_at": "2026-12-27T08:51+09:00",
   "runs": [],
-  "count": 102,
+  "count": 100,
   "added": 0
  },
  "events": [
-  {
-   "source": "서울 도서관 강연",
-   "title": "성동구립도서관 문화가 있는 날 김헌 작가와의 만남 — 『오뒷세이아』가 오늘 우리에게 묻다",
-   "date": "2026-11-11",
-   "start": "19:00",
-   "end": "",
-   "city": "서울",
-   "venue": "소월아트홀 (성동구)",
-   "speakers": [
-    "김헌"
-   ],
-   "book": "오뒷세이아",
-   "categories": [
-    "인문",
-    "문학"
-   ],
-   "format": "강연",
-   "audience": "성인",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "보도마다 시작 시각이 19시·20시로 엇갈림",
-   "registration": "성동구 구립도서관 안내 참고",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2484860",
-   "summary": "서양고전학자 김헌이 『오뒷세이아』를 오늘의 자리에서 다시 읽는 인문학 강연.",
-   "confidence": "보도",
-   "relevance": 0.75,
-   "speaker_weight": 0.7,
-   "first_seen": "2026-10-29",
-   "last_seen": "2026-10-29",
-   "id": "100bb37ee2",
-   "score": 68
-  },
-  {
-   "title": "편집자의 세 번 읽기 (2회) — 김준섭 편집자",
-   "date": "2026-11-11",
-   "start": "",
-   "end": "",
-   "city": "서울",
-   "venue": "서울문화예술교육센터 용산",
-   "speakers": [
-    "김준섭"
-   ],
-   "book": "",
-   "categories": [
-    "글쓰기",
-    "문학"
-   ],
-   "format": "워크숍",
-   "audience": "성인",
-   "festival": "문학으로 모이는 방법들 2026",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "서울문화재단 누리집·연희문학창작촌 인스타그램(@artspace_yeonhui)에서 안내 (서울시민예술학교 협력, 3회 연속)",
-   "url": "https://www.newscj.com/news/articleView.html?idxno=3438999",
-   "summary": "한겨레출판 편집자와 웹진 ‘비유’ 수록작을 편집자의 눈으로 세 번 읽는다. 원고를 보는 시선을 배우는 자리.",
-   "confidence": "보도",
-   "relevance": 0.93,
-   "speaker_weight": 0.5,
-   "source": "초기 조사 (2026-10-09)",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "id": "7bf5ef648c",
-   "score": 80
-  },
   {
    "source": "서울 철학·인문 강좌",
    "start": "15:00",
