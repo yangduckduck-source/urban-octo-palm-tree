@@ -1,73 +1,11 @@
 {
  "meta": {
-  "updated_at": "2026-12-27T08:51+09:00",
+  "updated_at": "2026-12-28T08:51+09:00",
   "runs": [],
-  "count": 100,
+  "count": 98,
   "added": 0
  },
  "events": [
-  {
-   "source": "서울 철학·인문 강좌",
-   "start": "15:00",
-   "end": "17:00",
-   "city": "서울",
-   "festival": "한성대 인문학 살롱: 시간을 넘어, 인간을 이해하다",
-   "audience": "누구나",
-   "price": "무료",
-   "price_note": "선착순 기념품",
-   "url": "https://hansung.ac.kr/bbs/hansung/2127/225257/artclView.do",
-   "confidence": "확정",
-   "format": "강연",
-   "book": "",
-   "title": "한성대 기초학문 특강 ② 철학 — 윤형식 ‘시장과 인간: 모더니티에 대한 철학적 성찰’",
-   "date": "2026-11-12",
-   "venue": "한성대학교 미래관 지하 1층 DLC",
-   "speakers": [
-    "윤형식"
-   ],
-   "categories": [
-    "철학"
-   ],
-   "relevance": 0.75,
-   "speaker_weight": 0.3,
-   "registration": "구글 폼·포스터 QR 신청 (11/10 자정 마감)",
-   "summary": "시장과 인간의 관계를 실마리로 근대성을 철학적으로 되짚는 강연.",
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-10-28",
-   "id": "7b6aace41e",
-   "score": 67
-  },
-  {
-   "source": "예스24·알라딘 작가와의 만남",
-   "title": "[클래스24] 『쏘쿨의 구축명품 아파트 내집마련』 쏘쿨 저자 온라인 북토크 4회차",
-   "date": "2026-11-12",
-   "start": "",
-   "end": "",
-   "city": "온라인",
-   "venue": "유튜브 라이브",
-   "speakers": [
-    "쏘쿨"
-   ],
-   "book": "쏘쿨의 구축명품 아파트 내집마련",
-   "categories": [
-    "인문"
-   ],
-   "format": "북토크",
-   "audience": "성인",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "예스24 클래스24에서 신청 (10/19~11/10, 모집 예정)",
-   "url": "https://www.yes24.com/Product/Class",
-   "summary": "부동산 내집마련서 저자 쏘쿨이 유튜브 라이브로 여는 클래스24 온라인 북토크 4회차. 재테크 주제.",
-   "confidence": "추정",
-   "relevance": 0.1,
-   "speaker_weight": 0.3,
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-10-20",
-   "id": "864de5cf08",
-   "score": 28
-  },
   {
    "source": "서울 철학·인문 강좌",
    "start": "16:00",

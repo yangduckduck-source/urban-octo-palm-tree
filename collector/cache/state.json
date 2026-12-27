@@ -35,9 +35,9 @@
    "last_slot": 739977
   },
   "서울 독립서점·출판사 북토크": {
-   "cursor": 78,
-   "last_run": "2026-12-26",
-   "last_slot": 739976
+   "cursor": 81,
+   "last_run": "2026-12-28",
+   "last_slot": 739978
   },
   "서울 문학관·문학재단": {
    "cursor": 54,
@@ -45,9 +45,9 @@
    "last_slot": 739976
   },
   "서울 서점 북토크": {
-   "cursor": 147,
-   "last_run": "2026-12-27",
-   "last_slot": 739977
+   "cursor": 150,
+   "last_run": "2026-12-28",
+   "last_slot": 739978
   },
   "서울 철학·인문 강좌": {
    "cursor": 78,
@@ -60,9 +60,9 @@
    "last_slot": 739976
   },
   "예스24·알라딘·교보 작가와의 만남": {
-   "cursor": 90,
-   "last_run": "2026-12-27",
-   "last_slot": 739977
+   "cursor": 93,
+   "last_run": "2026-12-28",
+   "last_slot": 739978
   },
   "온라인 북토크·강연": {
    "cursor": 78,
@@ -70,9 +70,9 @@
    "last_slot": 739977
   },
   "지방 도서관 게시판 직접 열람": {
-   "cursor": 112,
-   "last_run": "2026-12-27",
-   "last_slot": 739977
+   "cursor": 116,
+   "last_run": "2026-12-28",
+   "last_slot": 739978
   },
   "청주 도서관·문화기관": {
    "cursor": 66,
@@ -460,7 +460,9 @@
   "https://www.ppss.kr/news/articleView.html?idxno=328640",
   "https://www.cctoday.co.kr/news/articleView.html?idxno=2242196",
   "https://www.mhns.co.kr/news/articleView.html?idxno=773803",
-  "http://www.newstown.co.kr/news/articleView.html?idxno=726830"
+  "http://www.newstown.co.kr/news/articleView.html?idxno=726830",
+  "https://www.kyeongin.com/article/1777608",
+  "https://www.rcast.co.kr/news/articleView.html?idxno=32410"
  ],
  "verified": {
   "04d52a55bc": "2026-11-26",
