@@ -1,9 +1,15 @@
 {
  "meta": {
-  "updated_at": "2026-12-28T08:51+09:00",
-  "runs": [],
-  "count": 98,
-  "added": 0
+  "updated_at": "2026-12-29T08:51+09:00",
+  "runs": [
+   {
+    "mission": "온라인 북토크·강연",
+    "found": 1,
+    "kept": 1
+   }
+  ],
+  "count": 99,
+  "added": 1
  },
  "events": [
   {
@@ -3004,6 +3010,37 @@
    "last_seen": "2026-12-23",
    "id": "2e878a1326",
    "score": 44
+  },
+  {
+   "source": "온라인 북토크·강연",
+   "title": "<워크아미> 세종 북토크 — 배하연 『세종의 질문』",
+   "date": "2027-01-23",
+   "start": "11:00",
+   "end": "13:00",
+   "city": "세종",
+   "venue": "세종 헤이믈 카페",
+   "speakers": [
+    "배하연"
+   ],
+   "book": "세종의 질문",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "누구나",
+   "festival": "",
+   "price": "유료",
+   "price_note": "일반 20,000원, 도서 포함 35,000원",
+   "registration": "워크아미 신청 페이지",
+   "url": "https://www.yugacrew.com/crewtalk/21532",
+   "summary": "『세종의 질문』 저자와 나누는 대화. 감각세종 최우수상품 10선 선정 기념 앙코르 북토크.",
+   "confidence": "보도",
+   "relevance": 0.45,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "id": "ecac0ff5be",
+   "score": 48
   },
   {
    "source": "예스24·알라딘·교보 작가와의 만남",
