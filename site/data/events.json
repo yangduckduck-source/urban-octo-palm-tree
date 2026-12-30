@@ -1,9 +1,15 @@
 {
  "meta": {
-  "updated_at": "2026-12-30T08:51+09:00",
-  "runs": [],
-  "count": 99,
-  "added": 0
+  "updated_at": "2026-12-31T08:52+09:00",
+  "runs": [
+   {
+    "mission": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+    "found": 3,
+    "kept": 3
+   }
+  ],
+  "count": 102,
+  "added": 3
  },
  "events": [
   {
@@ -2883,6 +2889,38 @@
    "score": 66
   },
   {
+   "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+   "title": "김대규 X 박진규 북토크",
+   "date": "2027-01-16",
+   "start": "14:00",
+   "end": "",
+   "city": "서울",
+   "venue": "알라딘빌딩 1층 강연장",
+   "speakers": [
+    "김대규",
+    "박진규"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "알라딘 작가와의 만남 페이지에서 신청(12/30~1/12)",
+   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
+   "summary": "",
+   "confidence": "확정",
+   "relevance": 0.4,
+   "speaker_weight": 0.4,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "id": "966e10a3fa",
+   "score": 49
+  },
+  {
    "source": "예스24·알라딘·교보 작가와의 만남",
    "title": "보라토크 — 류수영 편",
    "date": "2027-01-16",
@@ -2975,6 +3013,39 @@
    "score": 44
   },
   {
+   "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+   "title": "구해줘 나의 브랜드 — 정성연 X 김상률 X 조명광 북토크",
+   "date": "2027-01-20",
+   "start": "19:00",
+   "end": "",
+   "city": "서울",
+   "venue": "알라딘빌딩 1층 강연장",
+   "speakers": [
+    "정성연",
+    "김상률",
+    "조명광"
+   ],
+   "book": "",
+   "categories": [
+    "인문"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "알라딘 작가와의 만남 페이지에서 신청(12/28~1/17)",
+   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
+   "summary": "브랜딩을 다루는 북토크.",
+   "confidence": "확정",
+   "relevance": 0.1,
+   "speaker_weight": 0.3,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "id": "0178c057c3",
+   "score": 41
+  },
+  {
    "source": "예스24·알라딘·교보 작가와의 만남",
    "title": "보라토크 — 강다은 편",
    "date": "2027-01-20",
@@ -3004,6 +3075,39 @@
    "last_seen": "2026-12-23",
    "id": "2e878a1326",
    "score": 44
+  },
+  {
+   "source": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
+   "title": "홍승은 X 송강원 북토크",
+   "date": "2027-01-21",
+   "start": "19:30",
+   "end": "",
+   "city": "서울",
+   "venue": "문학살롱 초고(서울 마포구)",
+   "speakers": [
+    "홍승은",
+    "송강원"
+   ],
+   "book": "",
+   "categories": [
+    "문학",
+    "글쓰기"
+   ],
+   "format": "북토크",
+   "audience": "성인",
+   "festival": "",
+   "price": "무료",
+   "price_note": "",
+   "registration": "알라딘 작가와의 만남 페이지에서 신청(12/29~1/17)",
+   "url": "https://www.aladin.co.kr/events/wevent_author.aspx",
+   "summary": "에세이 작가 두 사람이 함께하는 북토크.",
+   "confidence": "확정",
+   "relevance": 0.7,
+   "speaker_weight": 0.45,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "id": "d2f3a398b2",
+   "score": 73
   },
   {
    "source": "온라인 북토크·강연",
