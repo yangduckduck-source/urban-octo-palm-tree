@@ -1,49 +1,11 @@
 {
  "meta": {
-  "updated_at": "2026-12-31T08:52+09:00",
-  "runs": [
-   {
-    "mission": "예스24·알라딘·교보 작가와의 만남 (온라인 포함)",
-    "found": 3,
-    "kept": 3
-   }
-  ],
-  "count": 102,
-  "added": 3
+  "updated_at": "2027-01-01T08:51+09:00",
+  "runs": [],
+  "count": 101,
+  "added": 0
  },
  "events": [
-  {
-   "source": "서울 철학·인문 강좌",
-   "start": "16:00",
-   "end": "18:00",
-   "city": "서울",
-   "venue": "서울대학교 철학사상연구소 (관악캠퍼스 6동 403호)",
-   "book": "",
-   "format": "강연",
-   "audience": "성인",
-   "festival": "",
-   "price": "미확인",
-   "price_note": "",
-   "registration": "서울대 철학사상연구소 공지 참고",
-   "url": "https://www.snu.ac.kr/snunow/events?bbsidx=177470&md=v",
-   "confidence": "확정",
-   "speaker_weight": 0.4,
-   "title": "서울대 철학사상연구소 강연 시리즈 (2회) — 박진호",
-   "date": "2026-11-16",
-   "speakers": [
-    "박진호"
-   ],
-   "categories": [
-    "철학",
-    "인문"
-   ],
-   "relevance": 0.7,
-   "summary": "박진호 교수가 대형 AI 모델이 언어를 배우는 과정을 언어학·철학의 눈으로 짚는 강연. 6회 시리즈의 둘째 회.",
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-10-28",
-   "id": "7367adcfd5",
-   "score": 65
-  },
   {
    "source": "서울 도서관 강연",
    "title": "종로도서관 개관기념일 특강 「당신의 계절을 시로 쓰다」 (2강)",
